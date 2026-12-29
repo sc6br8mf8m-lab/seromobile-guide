@@ -13,219 +13,292 @@
 <meta property="og:url" content="https://sc6br8mf8m-lab.github.io/seromobile-guide/">
 <meta property="og:site_name" content="세로모바일 공개 가이드">
 <meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#007C6B">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css">
 <style>
 :root{
-  --mint:#7DE6C9;
   --teal:#007C6B;
   --teal-dark:#00594D;
-  --ink:#16201E;
-  --muted:#55615E;
-  --line:#E3E8E6;
-  --bg:#F6F8F7;
+  --teal-soft:#DFF3EE;
+  --mint:#E8F6F2;
+  --mint-2:#CDEBE3;
+  --ink:#0F1E1A;
+  --body:#3A4845;
+  --muted:#667672;
+  --line:#E4ECEA;
+  --bg:#F5F7F8;
   --card:#FFFFFF;
-  --warn-bg:#FFF7E8;
-  --warn-line:#F0D9A8;
+  --warn-bg:#FFF8E6;
+  --warn-line:#F1DFAF;
+  --warn-ink:#6D5200;
+  --radius:16px;
+  --shadow:0 1px 2px rgba(15,30,26,.04),0 8px 22px rgba(15,30,26,.06);
+  --max-w:720px;
 }
-*{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:12px}
 body{
   margin:0;
   background:var(--bg);
   color:var(--ink);
-  font-family:"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",system-ui,sans-serif;
   font-size:16px;
   line-height:1.65;
+  letter-spacing:-.01em;
   word-break:keep-all;
   overflow-wrap:anywhere;
+  -webkit-font-smoothing:antialiased;
 }
+img{max-width:100%}
 a{color:var(--teal);text-decoration:underline;text-underline-offset:2px}
 a:hover{color:var(--teal-dark)}
-.wrap{max-width:920px;margin:0 auto;padding:0 18px}
-header.site{
-  background:var(--card);
-  border-bottom:1px solid var(--line);
-}
-header.site .wrap{
-  display:flex;align-items:center;justify-content:space-between;gap:12px;
-  min-height:56px;padding-top:10px;padding-bottom:10px;
-}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:800;font-size:18px}
-.brand .logo{
-  display:inline-flex;align-items:center;justify-content:center;
-  width:34px;height:34px;border-radius:10px;
-  background:linear-gradient(135deg,var(--mint),var(--teal));
-  color:#fff;font-size:15px;font-weight:800;letter-spacing:-.5px;
-}
-.brand small{display:block;font-size:11.5px;font-weight:600;color:var(--muted);letter-spacing:0}
-header.site nav{display:flex;gap:14px;flex-wrap:wrap}
-header.site nav a{font-size:14px;font-weight:700;text-decoration:none;white-space:nowrap}
+h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0}
+.wrap{width:100%;max-width:var(--max-w);margin:0 auto;padding:0 16px}
 
-.hero{
-  background:linear-gradient(180deg,#FFFFFF 0%,#EFFAF6 100%);
-  border-bottom:1px solid var(--line);
-  padding:34px 0 26px;
-}
-.hero .eyebrow{
-  display:inline-block;margin:0 0 10px;
-  padding:4px 10px;border-radius:999px;
-  background:rgba(125,230,201,.28);color:var(--teal-dark);
-  font-size:13px;font-weight:800;letter-spacing:.2px;
-}
-.hero h1{
-  margin:0 0 10px;font-size:30px;line-height:1.3;letter-spacing:-.5px;
-}
-.hero p.lead{margin:0 0 18px;color:var(--muted);font-size:16px;max-width:720px}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px;padding:0;list-style:none}
-.chips li{
-  background:var(--card);border:1px solid var(--line);border-radius:10px;
-  padding:7px 12px;font-size:14px;font-weight:700;
-}
-.chips li b{color:var(--teal-dark)}
-.hero-actions{display:flex;flex-wrap:wrap;gap:10px}
+/* Header */
+.site-header{background:#fff;border-bottom:1px solid var(--line)}
+.site-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:56px}
+.brand{display:flex;align-items:center;gap:9px;text-decoration:none;color:var(--ink);font-weight:800;font-size:17px;letter-spacing:-.02em;line-height:1.2}
+.brand .mark{flex:0 0 auto;width:32px;height:32px;border-radius:10px;background:linear-gradient(135deg,#27B49E,#007C6B);color:#fff;display:grid;place-items:center;font-size:15px;font-weight:800}
+.brand small{display:block;font-size:11px;font-weight:600;color:var(--muted);letter-spacing:0;margin-top:1px}
+.header-nav{display:flex;align-items:center;gap:2px;flex:0 0 auto}
+.header-nav a{font-size:13.5px;font-weight:700;color:var(--body);text-decoration:none;padding:8px 9px;border-radius:9px;white-space:nowrap}
+.header-nav a:hover{background:var(--mint);color:var(--teal-dark)}
 
-main{padding:26px 0 40px}
-section.card{
-  background:var(--card);border:1px solid var(--line);border-radius:14px;
-  padding:22px 20px;margin:0 0 18px;
-}
-section.card h2{
-  margin:0 0 14px;font-size:21px;line-height:1.35;letter-spacing:-.3px;
-}
-section.card h3{margin:20px 0 8px;font-size:17px}
-section.card > :last-child{margin-bottom:0}
-p{margin:0 0 12px}
-.note{font-size:14px;color:var(--muted)}
+/* Hero */
+.hero{padding:18px 0 6px;background:linear-gradient(180deg,#FFFFFF 0%,var(--bg) 100%)}
+.hero-banner{display:block;width:100%;height:auto;border-radius:var(--radius);border:1px solid var(--line);box-shadow:var(--shadow);background:#fff}
+.hero h1{margin:22px 0 8px;font-size:clamp(25px,7.2vw,34px);line-height:1.28;letter-spacing:-.035em;font-weight:800}
+.hero .sub{margin:0 0 16px;color:var(--muted);font-size:15.5px;line-height:1.6}
+.badges{display:flex;flex-wrap:wrap;gap:7px;padding:0;list-style:none;margin:0 0 18px}
+.badges li{display:inline-flex;align-items:center;gap:5px;padding:7px 11px;border-radius:10px;background:var(--mint);color:var(--teal-dark);font-size:13.5px;font-weight:700;line-height:1.3}
+.badges li b{font-weight:800}
+.hero-cta{display:grid;grid-template-columns:1fr 1fr;gap:9px}
 
-.summary-list{margin:0;padding:0;list-style:none;display:grid;gap:9px}
-.summary-list li{
-  display:flex;gap:10px;align-items:flex-start;
-  padding:10px 12px;border-radius:10px;background:var(--bg);
-  font-size:15px;
-}
-.summary-list li .k{
-  flex:0 0 auto;min-width:96px;font-weight:800;color:var(--teal-dark);font-size:14px;
-}
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:52px;padding:12px 16px;border-radius:14px;font-family:inherit;font-weight:800;font-size:16px;line-height:1.3;letter-spacing:-.01em;text-decoration:none;text-align:center;border:1px solid transparent;cursor:pointer;transition:background-color .15s,border-color .15s,color .15s,transform .1s;-webkit-tap-highlight-color:transparent}
+.btn:active{transform:scale(.985)}
+.btn-primary{background:var(--teal);color:#fff;box-shadow:0 8px 18px rgba(0,124,107,.22)}
+.btn-primary:hover{background:var(--teal-dark);color:#fff}
+.btn-ghost{background:#fff;color:var(--ink);border-color:var(--line);box-shadow:0 1px 2px rgba(15,30,26,.04)}
+.btn-ghost:hover{border-color:var(--teal);color:var(--teal-dark)}
+.btn-sm{min-height:44px;padding:9px 13px;font-size:14.5px;border-radius:12px}
+.btn-row{display:flex;flex-wrap:wrap;gap:9px;margin-top:16px}
+.btn-row .btn{flex:1 1 160px}
 
-.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:10px}
-table{width:100%;border-collapse:collapse;font-size:14.5px;min-width:600px}
-caption{caption-side:top;text-align:left;font-size:13.5px;color:var(--muted);padding:8px 10px 6px}
-th,td{padding:11px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
-thead th{background:#EAF7F2;color:var(--teal-dark);font-weight:800;white-space:nowrap}
-tbody tr:last-child td{border-bottom:0}
-tbody th{font-weight:700;white-space:nowrap;background:#FAFCFB}
-td strong{font-weight:800;white-space:nowrap}
+/* Sections */
+main{padding:8px 0 34px}
+.sec{margin:32px 0 0}
+.sec-head{margin:0 0 12px}
+.eyebrow{display:inline-block;margin:0 0 3px;font-size:13px;font-weight:800;color:var(--teal);letter-spacing:0}
+.sec h2{margin:0;font-size:22px;font-weight:800;line-height:1.32;letter-spacing:-.03em}
+.sec-lead{margin:-2px 0 13px;font-size:15px;color:var(--muted);line-height:1.6}
+.sec-lead b{color:var(--ink)}
+.esim-common{margin:-4px 0 12px;font-size:13px;color:var(--muted);line-height:1.6}
+.sec-foot{margin:12px 0 0;font-size:14px;color:var(--muted);line-height:1.6}
+.note{margin:12px 0 0;font-size:13.5px;color:var(--muted);line-height:1.65}
+.note b{color:var(--body)}
+.sec h3.sub-h{margin:20px 0 9px;font-size:16px;font-weight:800;letter-spacing:-.02em}
 
-.callout{
-  border:1px solid var(--warn-line);background:var(--warn-bg);
-  border-radius:10px;padding:12px 14px;font-size:14px;margin-top:14px;
-}
+/* Path picker */
+.paths{display:grid;grid-template-columns:1fr;gap:12px}
+.path{display:flex;flex-direction:column;gap:10px;padding:18px;border-radius:var(--radius);background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow)}
+.path.online{border-color:#BFE1D8;background:linear-gradient(180deg,#FFFFFF 0%,#F2FAF8 100%)}
+.path-top{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.pill{display:inline-flex;align-items:center;padding:4px 10px;border-radius:999px;font-size:12.5px;font-weight:800;line-height:1.4}
+.pill-yes{background:var(--teal-soft);color:var(--teal-dark)}
+.pill-no{background:#FFF0D2;color:#8A5B00}
+.path-icon{display:grid;place-items:center;width:40px;height:40px;border-radius:12px;background:var(--mint);color:var(--teal);flex:0 0 auto}
+.path.visit .path-icon{background:#FFF3DC;color:#B27400}
+.path-icon svg{display:block;width:22px;height:22px}
+.path h3{font-size:21px;font-weight:800;letter-spacing:-.03em;line-height:1.3}
+.path-list{display:grid;gap:6px;padding:0;list-style:none;font-size:14.5px;color:var(--body);line-height:1.55}
+.path-list li{position:relative;padding-left:13px}
+.path-list li::before{content:"";position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--teal)}
+.path-list b{color:var(--ink);font-weight:800}
+.path-note{padding:10px 12px;border-radius:11px;background:#fff;border:1px solid var(--line);font-size:13px;color:var(--body);font-weight:600;line-height:1.55}
+.auth{padding:11px 12px 9px;border-radius:12px;background:#fff;border:1px solid var(--line)}
+.auth-label{display:block;font-size:12.5px;font-weight:800;color:var(--teal-dark);margin:0 0 6px}
+.auth img{display:block;width:100%;height:auto;border-radius:8px}
+.path-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:4px}
+.path-actions .btn{flex:1 1 130px}
 
-.paths{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-.path{border:1px solid var(--line);border-radius:12px;padding:16px 15px;background:var(--bg);display:flex;flex-direction:column}
-.path.visit{border:2px solid var(--teal);background:#F0FBF7}
-.path .tag{display:inline-block;align-self:flex-start;padding:3px 10px;border-radius:999px;background:rgba(125,230,201,.35);color:var(--teal-dark);font-size:13px;font-weight:800;margin:0 0 8px}
-.path h3{margin:0 0 6px;font-size:18px;line-height:1.35}
-.path p{margin:0 0 8px;font-size:15px}
-.path .path-note{font-size:13.5px;color:var(--muted)}
-.path .path-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:6px}
-.steps{margin:0 0 12px;padding-left:20px}
-.steps li{margin:0 0 6px}
-.check-list{margin:0 0 6px;padding:0;list-style:none;display:grid;gap:8px}
-.check-list li{padding:10px 12px;border-radius:10px;background:var(--bg);font-size:15px}
+/* SIM cards */
+.sim-grid{display:grid;grid-template-columns:1fr;gap:12px}
+.sim-card{display:flex;flex-direction:row;border-radius:var(--radius);overflow:hidden;background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow)}
+.sim-photo{flex:0 0 102px;width:102px;display:grid;place-items:center;background:#fff;border-right:1px solid var(--line);padding:8px}
+.sim-photo img{display:block;width:100%;height:auto;max-height:96px;object-fit:contain}
+.sim-body{display:flex;flex-direction:column;align-items:flex-start;gap:2px;flex:1;min-width:0;padding:12px 13px}
+.sim-name{display:block;font-size:15px;font-weight:800;letter-spacing:-.02em;line-height:1.35;margin-top:3px}
+.sim-price{display:block;font-size:22px;font-weight:800;letter-spacing:-.03em;line-height:1.25;color:var(--ink)}
+.sim-line{margin-top:2px;font-size:12.5px;color:var(--muted);line-height:1.5}
+.sim-warn{margin-top:4px;padding:3px 7px;border-radius:7px;background:var(--warn-bg);border:1px solid var(--warn-line);color:var(--warn-ink);font-size:12px;font-weight:600;line-height:1.45}
+.net{display:inline-flex;align-items:center;padding:3px 8px;border-radius:999px;font-size:11.5px;font-weight:800;line-height:1.5;letter-spacing:0;white-space:nowrap}
+.net-k{background:#E7F0FF;color:#1A56B5}
+.net-l{background:#FCE9F1;color:#AB245B}
 
-.hero-banner{display:block;width:100%;max-width:520px;height:auto;border-radius:16px;border:1px solid var(--line);margin:0 0 14px}
+.esim-card{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-top:12px;padding:16px 17px;border-radius:var(--radius);background:linear-gradient(135deg,#0B8A78 0%,#007C6B 55%,#006B5C 100%);color:#fff;box-shadow:0 10px 22px rgba(0,124,107,.24)}
+.esim-info{flex:1 1 210px;min-width:0;display:grid;gap:4px;justify-items:start}
+.esim-card .net{background:rgba(255,255,255,.2);color:#fff}
+.esim-info h3{font-size:19px;font-weight:800;letter-spacing:-.02em;line-height:1.3;color:#fff}
+.esim-info h3 b{font-size:24px;font-weight:800;margin-left:3px}
+.esim-info p{font-size:13px;color:rgba(255,255,255,.9);line-height:1.55}
+.esim-card .btn{background:#fff;border-color:#fff;color:var(--teal-dark);box-shadow:none;flex:0 0 auto}
+.esim-card .btn:hover{background:#E8F6F2;color:var(--teal-dark)}
 
-.auth-block{margin-top:16px;padding:14px 14px 12px;border:1px solid var(--line);border-radius:12px;background:#FAFCFB}
-.auth-block h3{margin:0 0 4px;font-size:15.5px}
-.auth-block p{margin:0 0 10px;font-size:13.5px;color:var(--muted)}
-.auth-fig{margin:0}
-.auth-fig img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:10px;background:#fff}
+/* Network compare */
+.cmp-grid{display:grid;grid-template-columns:1fr;gap:12px}
+.cmp-card{padding:16px 16px 6px;border-radius:var(--radius);background:#fff;border:1px solid var(--line);box-shadow:var(--shadow)}
+.cmp-head{display:flex;align-items:center;gap:8px;padding-bottom:10px;margin-bottom:2px;border-bottom:1px solid var(--line)}
+.cmp-head h3{font-size:17px;font-weight:800;letter-spacing:-.02em}
+.cmp-card dl{display:grid}
+.cmp-card dl > div{display:grid;grid-template-columns:82px 1fr;gap:10px;padding:9px 0;border-bottom:1px solid #EEF3F1;align-items:start}
+.cmp-card dl > div:last-child{border-bottom:0}
+.cmp-card dt{font-size:12.5px;font-weight:700;color:var(--muted);line-height:1.6;padding-top:1px}
+.cmp-card dd{font-size:14px;color:var(--body);line-height:1.55}
+.cmp-card dd b{color:var(--teal-dark);font-weight:800}
 
-.sim-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:0 0 6px}
-.sim-card{margin:0;border:1px solid var(--line);border-radius:12px;background:var(--bg);overflow:hidden;display:flex;flex-direction:column}
-.sim-photo{display:flex;align-items:center;justify-content:center;background:#fff;border-bottom:1px solid var(--line);padding:10px}
-.sim-photo img{display:block;width:100%;height:240px;object-fit:contain}
-.sim-card figcaption{padding:12px 13px 14px;font-size:14px}
-.sim-card .sim-name{display:block;font-weight:800;font-size:15.5px;line-height:1.4;margin:0 0 2px}
-.sim-card .sim-price{display:block;font-weight:800;color:var(--teal-dark);font-size:17px;line-height:1.4;margin:0 0 4px}
-.sim-card .sim-meta{display:block;color:var(--muted);font-size:13px;line-height:1.55}
+/* Tabs + shot grid */
+.tabs .tablist{display:none}
+.tabs.is-ready .tablist{display:flex;gap:4px;padding:4px;margin:0 0 14px;border-radius:14px;background:#E6EDEC}
+.tab{flex:1;display:inline-flex;align-items:baseline;justify-content:center;gap:5px;min-height:44px;padding:9px 8px;border:0;border-radius:11px;background:transparent;color:var(--muted);font-family:inherit;font-size:15px;font-weight:800;letter-spacing:-.01em;cursor:pointer;transition:background-color .15s,color .15s,box-shadow .15s;-webkit-tap-highlight-color:transparent}
+.tab span{font-size:12px;font-weight:700;opacity:.85}
+.tab.is-active{background:#fff;color:var(--teal-dark);box-shadow:0 2px 8px rgba(15,30,26,.10)}
+.tab:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+.panel{padding-top:2px}
+.panel[hidden]{display:none}
+.panel.is-active{animation:panelIn .2s ease}
+@keyframes panelIn{from{opacity:.4;transform:translateY(3px)}to{opacity:1;transform:none}}
+.chip-row{display:flex;flex-wrap:wrap;gap:6px;padding:0;list-style:none;margin:0 0 10px}
+.chip-row li{padding:5px 10px;border-radius:999px;background:var(--mint);color:var(--teal-dark);font-size:12.5px;font-weight:800;line-height:1.5}
+.shot-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.shot{position:relative;display:block;overflow:hidden;border-radius:14px;border:1px solid var(--line);background:#fff;box-shadow:var(--shadow);line-height:0;text-decoration:none;cursor:zoom-in;-webkit-tap-highlight-color:transparent}
+.shot img{display:block;width:100%;height:auto;background:#fff}
+.shot:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+.shot-note{grid-column:1 / -1;padding:11px 13px;border-radius:12px;background:var(--warn-bg);border:1px solid var(--warn-line);color:#5F4A00;font-size:13px;line-height:1.6}
+.shot-note strong{font-weight:800;color:#4A3900}
+.spec-box{margin-top:14px;padding:14px 15px;border-radius:14px;background:#fff;border:1px solid var(--line);box-shadow:0 1px 2px rgba(15,30,26,.03)}
+.spec-list{display:grid;padding:0;list-style:none}
+.spec-list li{display:grid;grid-template-columns:74px 1fr;gap:10px;padding:9px 0;border-bottom:1px solid #EEF3F1;font-size:14px;line-height:1.6}
+.spec-list li:first-child{padding-top:0}
+.spec-list li:last-child{border-bottom:0;padding-bottom:0}
+.spec-list li > span{font-size:12.5px;font-weight:800;color:var(--teal-dark);padding-top:1px}
+.spec-list p{color:var(--body)}
+.spec-list b{font-weight:800;color:var(--ink)}
 
-.step-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:0 0 6px}
-.step-card{margin:0;border:1px solid var(--line);border-radius:12px;background:#FAFCFB;overflow:hidden;display:flex;flex-direction:column}
-.step-card a{display:block;text-decoration:none;color:inherit;line-height:0}
-.step-card img{display:block;width:100%;height:auto;background:#fff}
-.step-note{grid-column:1 / -1;border:1px solid var(--warn-line);background:var(--warn-bg);border-radius:10px;padding:11px 13px;font-size:13.5px;line-height:1.6}
+/* Plans */
+.plan-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.plan-card{display:flex;flex-direction:column;gap:4px;padding:15px 14px;border-radius:var(--radius);background:#fff;border:1px solid var(--line);box-shadow:var(--shadow)}
+.plan-name{font-size:12.5px;font-weight:800;color:var(--teal-dark);letter-spacing:0}
+.plan-price{font-size:14px;font-weight:700;color:var(--muted);line-height:1.4}
+.plan-price b{font-size:21px;font-weight:800;color:var(--ink);letter-spacing:-.03em;margin-left:2px}
+.plan-perks{display:flex;flex-wrap:wrap;gap:5px;padding:0;list-style:none;margin-top:5px}
+.plan-perks li{padding:4px 8px;border-radius:8px;background:var(--bg);font-size:12px;font-weight:600;color:var(--body);line-height:1.45}
 
-.faq details{
-  border:1px solid var(--line);border-radius:10px;padding:0;margin:0 0 9px;background:#FAFCFB;
-}
-.faq details[open]{background:var(--card)}
-.faq summary{
-  cursor:pointer;list-style:none;padding:13px 14px;font-weight:800;font-size:15.5px;
-  display:flex;justify-content:space-between;gap:12px;align-items:flex-start;
-}
+/* Hours */
+.hours-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.hour-card{display:flex;flex-direction:column;gap:1px;padding:14px;border-radius:14px;background:#fff;border:1px solid var(--line);box-shadow:var(--shadow)}
+.hour-card span{font-size:12.5px;font-weight:800;color:var(--teal-dark)}
+.hour-card strong{font-size:15.5px;font-weight:800;letter-spacing:-.02em;line-height:1.4}
+.hour-card small{font-size:12px;color:var(--muted)}
+.callout{margin-top:14px;padding:13px 14px;border-radius:12px;background:var(--warn-bg);border:1px solid var(--warn-line);color:#574400;font-size:13.5px;line-height:1.65}
+.callout strong{font-weight:800}
+.callout.warn{margin-top:16px}
+.callout a{color:#7A5A00;font-weight:700}
+
+/* Visit */
+.card{padding:18px;border-radius:var(--radius);background:#fff;border:1px solid var(--line);box-shadow:var(--shadow)}
+.card-lead{font-size:15px;color:var(--body);margin-bottom:14px}
+.visit-steps{display:grid;gap:10px;padding:0;list-style:none}
+.visit-steps li{display:flex;gap:10px;align-items:flex-start;font-size:14.5px;color:var(--body);line-height:1.6}
+.visit-steps .num{flex:0 0 auto;display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--teal);color:#fff;font-size:12.5px;font-weight:800;margin-top:1px}
+.visit-steps b{color:var(--ink);font-weight:800}
+.check-list{display:grid;gap:8px;padding:0;list-style:none}
+.check-list li{display:flex;flex-direction:column;gap:1px;padding:11px 13px;border-radius:12px;background:var(--bg);font-size:13px;line-height:1.5}
+.check-list b{font-weight:800;color:var(--ink);font-size:14.5px}
+.check-list span{color:var(--muted)}
+.center-link{margin-top:14px;text-align:center;font-size:14px;font-weight:700}
+
+/* Caution */
+.caution-card{display:flex;gap:12px;padding:17px 16px;border-radius:var(--radius);background:#FFFBF3;border:1px solid #F0DFBB}
+.caution-icon{flex:0 0 auto;display:grid;place-items:center;width:34px;height:34px;border-radius:11px;background:#FFE7B8;color:#8A5B00;font-weight:800;font-size:18px;line-height:1}
+.caution-card h2{font-size:17px;font-weight:800;letter-spacing:-.02em;line-height:1.4;margin-bottom:6px}
+.caution-card p{font-size:13.5px;line-height:1.65;color:#4F4020}
+.caution-card p + p{margin-top:6px}
+.caution-card b{font-weight:800;color:#3D2F10}
+
+/* FAQ */
+.faq{display:grid;gap:8px}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 1px 2px rgba(15,30,26,.03);overflow:hidden}
+.faq details[open]{border-color:#C9E4DC;box-shadow:var(--shadow)}
+.faq summary{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:15px 16px;font-size:15px;font-weight:700;line-height:1.5;letter-spacing:-.01em;cursor:pointer;list-style:none}
 .faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"＋";flex:0 0 auto;color:var(--teal);font-weight:800}
-.faq details[open] summary::after{content:"－"}
-.faq details .a{padding:0 14px 14px;font-size:15px;color:#25312E}
+.faq summary::after{content:"";flex:0 0 auto;width:8px;height:8px;border-right:2px solid var(--teal);border-bottom:2px solid var(--teal);transform:rotate(45deg) translateY(-2px);transition:transform .2s;margin-right:3px}
+.faq details[open] summary::after{transform:rotate(-135deg) translateY(-2px)}
+.faq .a{padding:0 16px 16px;font-size:14.5px;line-height:1.7;color:var(--body)}
+.faq .a b{color:var(--ink);font-weight:800}
+.faq details[open] .a{animation:panelIn .18s ease}
 
-.cta-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
-.cta{
-  display:flex;align-items:center;justify-content:space-between;gap:8px;
-  padding:13px 14px;border-radius:11px;text-decoration:none;
-  border:1px solid var(--line);background:var(--bg);color:var(--ink);
-  font-weight:800;font-size:15px;line-height:1.4;
-}
-.cta:hover{border-color:var(--teal);color:var(--teal-dark)}
-.cta.primary{background:var(--teal);border-color:var(--teal);color:#fff}
-.cta.primary:hover{background:var(--teal-dark);color:#fff}
-.cta .arrow{flex:0 0 auto;font-size:14px;font-weight:800}
+/* Link tiles */
+.link-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.link-tile{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:52px;padding:12px 14px;border-radius:13px;background:#fff;border:1px solid var(--line);box-shadow:0 1px 2px rgba(15,30,26,.03);color:var(--ink);font-size:14.5px;font-weight:700;text-decoration:none;line-height:1.35}
+.link-tile:hover{border-color:var(--teal);color:var(--teal-dark)}
+.link-tile .arr{flex:0 0 auto;color:var(--teal);font-weight:800}
+.link-tile.primary{grid-column:1 / -1;background:var(--teal);border-color:var(--teal);color:#fff;box-shadow:0 8px 18px rgba(0,124,107,.2)}
+.link-tile.primary .arr{color:#fff}
+.link-tile.primary:hover{background:var(--teal-dark);color:#fff}
 
-.btn{
-  display:inline-block;padding:11px 18px;border-radius:11px;
-  font-weight:800;font-size:15px;text-decoration:none;line-height:1.4;
-  border:1px solid var(--teal);color:var(--teal);background:var(--card);
-}
-.btn.primary{background:var(--teal);color:#fff}
-.btn:hover{background:var(--teal);color:#fff}
+/* Footer */
+.site-footer{margin-top:36px;padding:22px 0 30px;border-top:1px solid var(--line);background:#fff;font-size:13px;color:var(--muted);line-height:1.7}
+.site-footer p + p{margin-top:3px}
+.site-footer a{font-weight:700}
 
-footer.site{
-  border-top:1px solid var(--line);background:var(--card);
-  padding:20px 0 30px;font-size:14px;color:var(--muted);
-}
-footer.site p{margin:0 0 6px}
-footer.site a{font-weight:700}
+/* Sticky mobile bar */
+.mobile-bar{display:none;position:fixed;left:0;right:0;bottom:0;z-index:60;justify-content:center;padding:9px 12px calc(9px + env(safe-area-inset-bottom));background:rgba(255,255,255,.93);-webkit-backdrop-filter:saturate(180%) blur(14px);backdrop-filter:saturate(180%) blur(14px);border-top:1px solid var(--line);box-shadow:0 -6px 22px rgba(15,30,26,.08)}
+.mobile-bar .inner{display:grid;grid-template-columns:1fr 1.15fr;gap:8px;width:100%;max-width:var(--max-w)}
+.mobile-bar .btn{min-height:48px;font-size:15px;padding:10px 12px}
 
-@media (max-width:700px){
-  .sim-grid{grid-template-columns:1fr}
-  .sim-card{flex-direction:row}
-  .sim-photo{flex:0 0 42%;padding:8px;border-bottom:0;border-right:1px solid var(--line)}
-  .sim-photo img{height:150px}
-  .sim-card figcaption{padding:10px 12px}
+/* Lightbox */
+.lightbox{position:fixed;inset:0;z-index:120;display:flex;align-items:center;justify-content:center;padding:14px;background:rgba(6,14,12,.94)}
+.lightbox[hidden]{display:none}
+.lb-figure{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:10px;max-width:100%;max-height:100%}
+.lb-figure img{display:block;max-width:100%;max-height:calc(100vh - 136px);max-height:calc(100dvh - 136px);width:auto;height:auto;border-radius:12px;background:#fff}
+.lb-figure figcaption{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px;color:#EAF3F1;font-size:13.5px;font-weight:600;text-align:center;line-height:1.5}
+.lb-figure figcaption a{color:#9FE8D8;font-weight:700}
+.lb-btn{position:absolute;z-index:2;display:grid;place-items:center;width:42px;height:42px;border-radius:50%;border:1px solid rgba(255,255,255,.28);background:rgba(15,30,26,.62);color:#fff;font-size:22px;line-height:1;cursor:pointer;font-family:inherit;padding:0;box-shadow:0 2px 10px rgba(0,0,0,.3)}
+.lb-btn:hover{background:rgba(15,30,26,.85)}
+.lb-close{top:calc(14px + env(safe-area-inset-top));right:calc(14px + env(safe-area-inset-right));font-size:18px}
+.lb-prev{left:8px;top:50%;transform:translateY(-50%)}
+.lb-next{right:8px;top:50%;transform:translateY(-50%)}
+
+/* Responsive */
+@media (max-width:560px){
+  .header-nav .hide-sm{display:none}
+  .header-nav a{padding:8px 6px;font-size:13px}
 }
-@media (max-width:600px){
-  body{font-size:15.5px}
-  .hero{padding:26px 0 20px}
-  .hero h1{font-size:24px}
-  .wrap{padding:0 14px}
-  section.card{padding:18px 15px;border-radius:12px}
-  section.card h2{font-size:19px}
-  .summary-list li{flex-direction:column;gap:2px;padding:10px 11px}
-  .summary-list li .k{min-width:0}
-  .paths{grid-template-columns:1fr}
-  .chips li{font-size:13.5px}
-  .step-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-  .table-scroll{overflow:visible;border:0;border-radius:0}
-  table{min-width:0;font-size:14.5px}
-  caption{display:block;width:100%;padding:0 2px 8px;text-align:left}
-  thead{display:none}
-  table,tbody,tr,th,td{display:block;width:100%}
-  tbody tr{border:1px solid var(--line);border-radius:10px;margin:0 0 10px;background:#FAFCFB;overflow:hidden}
-  tbody tr:last-child{margin-bottom:0}
-  tbody th{background:#EAF7F2;white-space:normal;padding:9px 12px;border-bottom:1px solid var(--line)}
-  tbody td{border-bottom:1px solid var(--line);padding:9px 12px;display:flex;gap:10px;align-items:flex-start}
-  tbody td:last-child{border-bottom:0}
-  tbody td::before{content:attr(data-label);flex:0 0 82px;font-weight:800;color:var(--teal-dark);font-size:13.5px;line-height:1.6}
+@media (max-width:720px){
+  .mobile-bar{display:flex}
+  body{padding-bottom:calc(76px + env(safe-area-inset-bottom))}
+}
+@media (min-width:620px){
+  .paths{grid-template-columns:1fr 1fr}
+  .cmp-grid{grid-template-columns:1fr 1fr}
+}
+@media (min-width:700px){
+  .sim-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .sim-card{flex-direction:column}
+  .sim-photo{flex:0 0 auto;width:100%;height:168px;border-right:0;border-bottom:1px solid var(--line);padding:10px}
+  .sim-photo img{max-height:146px}
+  .sim-body{padding:13px 14px 16px}
+}
+@media (max-width:520px){
+  .lb-btn{width:38px;height:38px;font-size:20px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .panel.is-active,.faq details[open] .a{animation:none}
+  .btn,.tab,.faq summary::after{transition:none}
 }
 </style>
 <script type="application/ld+json">
@@ -327,449 +400,637 @@ footer.site a{font-weight:700}
 </head>
 <body>
 
-<header class="site">
+<header class="site-header">
   <div class="wrap">
     <a class="brand" href="https://seromobile.com/" target="_blank" rel="noopener">
-      <span class="logo" aria-hidden="true">S</span>
-      <span>세로모바일<small>선불폰·알뜰폰 개통 안내</small></span>
+      <span class="mark" aria-hidden="true">S</span>
+      <span>세로모바일<small>선불폰·알뜰폰 개통 가이드</small></span>
     </a>
-    <nav aria-label="바로가기">
-      <a href="#usim">유심 비교</a>
-      <a href="#steps">개통 10단계</a>
+    <nav class="header-nav" aria-label="바로가기">
+      <a class="hide-sm" href="#usim">유심</a>
+      <a class="hide-sm" href="#steps">개통 화면</a>
       <a href="https://seromobile.com/" target="_blank" rel="noopener">공식 사이트 ↗</a>
     </nav>
   </div>
 </header>
 
-<div class="hero">
+<section class="hero">
   <div class="wrap">
-    <p class="eyebrow">세로모바일 공개 가이드</p>
-    <h1>세로모바일 선불폰·알뜰폰 개통 안내</h1>
-    <p class="lead">KT K망·LG U+ L망 차감 방식부터 실물 유심 3종(8,800원·8,800원·5,000원)과 eSIM 가격·구매처, 대표 요금제, 간편인증서 유무에 따른 개통 방법과 일반유심 셀프개통 10단계 실제 화면까지 한 페이지에 정리했습니다.</p>
-    <img class="hero-banner" src="images/seromobile-banner.jpg" alt="SEROMOBILE 세로모바일 공식 배너" width="773" height="429" loading="eager">
-    <ul class="chips">
-      <li>실물 유심 <b>5,000원~8,800원</b></li>
-      <li>다이소 유심 <b>5,000원</b></li>
+    <img class="hero-banner" src="images/seromobile-banner.jpg" alt="SEROMOBILE 세로모바일 공식 배너" width="773" height="429" loading="eager" fetchpriority="high">
+    <h1>선불폰·알뜰폰 개통,<br>화면 그대로 따라하세요</h1>
+    <p class="sub">유심·eSIM 가격부터 개통 화면까지 한눈에</p>
+    <ul class="badges">
+      <li>유심 <b>5,000원~</b></li>
       <li>eSIM <b>2,750원</b></li>
-      <li>대표 요금제 <b>월 12,100원~</b></li>
-      <li>신규개통 <b>매일 08:00~21:50</b></li>
-      <li>간편인증서 없으면 <b>방문 개통</b></li>
+      <li>요금제 월 <b>12,100원~</b></li>
     </ul>
-    <div class="hero-actions">
-      <a class="btn primary" href="https://seromobile.com/" target="_blank" rel="noopener">공식 사이트에서 확인</a>
-      <a class="btn" href="#paths">내 개통 방법 보기</a>
-      <a class="btn" href="#steps">셀프개통 10단계 보기</a>
+    <div class="hero-cta">
+      <a class="btn btn-primary" href="https://www.n-telecom.co.kr/01074511530/view/open/selfopen_explain.aspx" target="_blank" rel="noopener">바로 개통 신청</a>
+      <a class="btn btn-ghost" href="https://pf.kakao.com/_LkRwG/chat" target="_blank" rel="noopener">1:1 카톡 상담</a>
     </div>
   </div>
-</div>
+</section>
 
 <main class="wrap">
 
-  <section class="card" id="paths">
-    <h2>내 상황에 맞는 개통 방법</h2>
+  <!-- 1. 내 상황부터 고르세요 -->
+  <section class="sec" id="paths">
+    <div class="sec-head">
+      <span class="eyebrow">개통 방법</span>
+      <h2>내 상황부터 고르세요</h2>
+    </div>
     <div class="paths">
-      <div class="path online">
-        <span class="tag">간편인증서 있음</span>
+      <article class="path online">
+        <div class="path-top">
+          <span class="pill pill-yes">간편인증서 있음</span>
+          <span class="path-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.5" width="10" height="19" rx="2.6"/><path d="M10.8 18.4h2.4"/></svg>
+          </span>
+        </div>
         <h3>비대면 셀프개통</h3>
-        <p>유심·eSIM을 준비하고 <strong>바로 신청</strong>하세요.</p>
-        <p class="path-note">신규개통 매일 08:00~21:50<br>번호이동 월~토 10:00~19:50</p>
-        <div class="path-actions">
-          <a class="btn primary" href="https://www.n-telecom.co.kr/01074511530/view/open/selfopen_explain.aspx" target="_blank" rel="noopener">바로 개통 신청</a>
-          <a class="btn" href="#steps">10단계 화면 보기</a>
+        <ul class="path-list">
+          <li>유심·eSIM만 준비하면 폰에서 바로 신청</li>
+          <li>본인 명의 휴대폰 간편인증서로 본인인증</li>
+          <li>신규개통 매일 08:00~21:50 · 번호이동 월~토 10:00~19:50</li>
+        </ul>
+        <div class="auth">
+          <span class="auth-label">지원 간편인증서 6종</span>
+          <img src="images/auth-icons.jpg" alt="지원 간편인증서 6종 — 카카오, 토스, PASS, 네이버, 국민은행, 신한은행" width="1921" height="397" loading="lazy">
         </div>
-      </div>
-      <div class="path visit">
-        <span class="tag">간편인증서 없음</span>
+        <div class="path-actions">
+          <a class="btn btn-primary btn-sm" href="https://www.n-telecom.co.kr/01074511530/view/open/selfopen_explain.aspx" target="_blank" rel="noopener">바로 개통 신청</a>
+          <a class="btn btn-ghost btn-sm" href="#steps" data-open-tab="usim">개통 화면 보기</a>
+        </div>
+      </article>
+
+      <article class="path visit">
+        <div class="path-top">
+          <span class="pill pill-no">간편인증서 없음</span>
+          <span class="path-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 9.5 5 4h14l1.5 5.5"/><path d="M4.5 9.5v9.3a1.2 1.2 0 0 0 1.2 1.2h12.6a1.2 1.2 0 0 0 1.2-1.2V9.5"/><path d="M9 20v-5.2h6V20"/></svg>
+          </span>
+        </div>
         <h3>방문 개통</h3>
-        <p>카카오톡으로 <strong>방문 지역·희망 시간</strong>을 먼저 알려 주세요. 가까운 센터와 준비물을 확인해 드려요.</p>
-        <p class="path-note"><strong>유심은 사기 전에 먼저 확인!</strong></p>
+        <ul class="path-list">
+          <li>카톡으로 방문 지역·희망 시간을 먼저 알려주세요</li>
+          <li>가까운 센터와 준비물을 확인해 드려요</li>
+          <li><b>유심은 사기 전에 먼저 확인!</b></li>
+        </ul>
+        <p class="path-note">준비물 — 신분증 원본 · 휴대폰+유심 · 첫 충전 요금</p>
         <div class="path-actions">
-          <a class="btn primary" href="https://pf.kakao.com/_LkRwG/chat" target="_blank" rel="noopener">카톡으로 방문 상담</a>
-          <a class="btn" href="https://seromobile.com/local-opening-guide/" target="_blank" rel="noopener">가까운 센터 보기</a>
+          <a class="btn btn-primary btn-sm" href="https://pf.kakao.com/_LkRwG/chat" target="_blank" rel="noopener">카톡으로 방문 상담</a>
+          <a class="btn btn-ghost btn-sm" href="https://seromobile.com/local-opening-guide/" target="_blank" rel="noopener">가까운 센터 보기</a>
         </div>
-      </div>
+      </article>
     </div>
-    <div class="auth-block">
-      <h3>지원 간편인증서 6종</h3>
-      <p>본인 명의 휴대폰의 간편인증서로 본인인증을 진행합니다. 아래 6종 중 하나가 있으면 비대면 셀프개통이 가능합니다.</p>
-      <figure class="auth-fig">
-        <img src="images/auth-icons.jpg" alt="간편인증서 아이콘 6종 — 카카오, 토스, PASS, 네이버, 국민은행, 신한은행" width="1921" height="397" loading="lazy">
-      </figure>
-      <p class="note" style="margin:10px 0 0">카카오 · 토스 · PASS · 네이버 · 국민은행 · 신한은행</p>
-    </div>
-    <p class="note" style="margin-top:10px">간편인증서가 없거나 미성년자라면 방문 개통이 필요합니다. <a href="#visit">방문 준비물 자세히 보기</a></p>
+    <p class="sec-foot">간편인증서가 없거나 미성년자라면 방문 개통이 필요해요. <a href="#visit">방문 준비물 보기</a> · <a href="https://seromobile.com/start/" target="_blank" rel="noopener">내 개통 방법 찾기 →</a></p>
   </section>
 
-  <section class="card" id="summary">
-    <h2>한눈에 요약</h2>
-    <ul class="summary-list">
-      <li><span class="k">통신망</span><span>앤텔레콤 알뜰폰 — KT K망 / LG U+ L망</span></li>
-      <li><span class="k">K망 유심</span><span>KT 바로유심 8,800원 — CU·GS25·이마트24·세븐일레븐 등 편의점·지하철 유심 자판기 (KT 미납·정지 단말기 불가)</span></li>
-      <li><span class="k">L망 유심</span><span>LG 모두의유심 원칩 8,800원 — 이마트24·스토리웨이 등 편의점·지하철 유심 자판기 (2016년 이전 출시 구형 기기 불가)</span></li>
-      <li><span class="k">다이소 유심</span><span>빨간유심 · L망 전용 · 5,000원 — 전국 다이소 매장 (2016년 이전 출시 구형 기기 불가)</span></li>
-      <li><span class="k">L망 eSIM</span><span>2,750원 (LG U+ L망 선불 전용, K망 선불 eSIM 불가 · 아이폰 11 이상·갤럭시 S23 이상, XS·XR 제외)</span></li>
-      <li><span class="k">대표 요금제</span><span>선불 LTE 기본1 월 12,100원 / LTE 선불396 월 39,600원 (부가세 포함)</span></li>
-      <li><span class="k">접수 시간</span><span>신규개통 매일 08:00~21:50 / 번호이동 월~토 10:00~19:50 (일·공휴일 제외, 해피콜 기준)</span></li>
-      <li><span class="k">간편인증</span><span>카카오·토스·PASS·국민은행·신한은행·네이버 인증서 / 없으면 방문 개통</span></li>
-      <li><span class="k">회선 제한</span><span>최근 180일 이내 개통 이력 3회선 초과 시 추가 개통 제한 가능</span></li>
-    </ul>
-  </section>
-
-  <section class="card" id="usim">
-    <h2>유심 3종 실물 비교</h2>
-    <p class="note">실제로 판매되는 실물 유심 패키지입니다. 망과 가격이 서로 다르니 구매 전에 제품명을 꼭 확인하세요.</p>
+  <!-- 2. 유심·eSIM -->
+  <section class="sec" id="usim">
+    <div class="sec-head">
+      <span class="eyebrow">가격 · 구매처</span>
+      <h2>유심·eSIM, 뭘 사야 할까요?</h2>
+    </div>
     <div class="sim-grid">
       <figure class="sim-card">
         <div class="sim-photo">
           <img src="images/sim-baro.jpg" alt="KT 바로유심 실물 패키지 — 청록색 패키지에 kt MVNO 알뜰폰, 바로유심 표기" width="1254" height="1254" loading="lazy">
         </div>
-        <figcaption>
-          <span class="sim-name">KT 바로유심</span>
+        <figcaption class="sim-body">
+          <span class="net net-k">KT K망</span>
+          <strong class="sim-name">KT 바로유심</strong>
           <span class="sim-price">8,800원</span>
-          <span class="sim-meta">KT K망 · CU·GS25·이마트24·세븐일레븐 등 편의점·지하철 유심 자판기 · KT 미납·정지 단말기 불가</span>
+          <p class="sim-line">CU·GS25·이마트24·세븐일레븐 등 편의점 · 지하철 유심 자판기</p>
+          <p class="sim-warn">KT 미납·정지 단말기는 개통 불가</p>
         </figcaption>
       </figure>
       <figure class="sim-card">
         <div class="sim-photo">
           <img src="images/sim-onechip.jpg" alt="LG U+ 모두의유심 원칩 실물 패키지 — 검은색 패키지에 LGU+ 로고와 모두의 유심 원칩 표기" width="860" height="741" loading="lazy">
         </div>
-        <figcaption>
-          <span class="sim-name">LG 모두의유심 원칩</span>
+        <figcaption class="sim-body">
+          <span class="net net-l">LG U+ L망</span>
+          <strong class="sim-name">LG 모두의유심 원칩</strong>
           <span class="sim-price">8,800원</span>
-          <span class="sim-meta">LG U+ L망 · 이마트24·스토리웨이 등 편의점·지하철 유심 자판기 · 2016년 이전 출시 구형 기기 불가</span>
+          <p class="sim-line">이마트24·스토리웨이 등 편의점 · 지하철 유심 자판기</p>
+          <p class="sim-warn">2016년 이전 출시 구형 기기는 사용 불가</p>
         </figcaption>
       </figure>
       <figure class="sim-card">
         <div class="sim-photo">
           <img src="images/sim-daiso.jpg" alt="다이소에서 파는 빨간색 L망 전용 유심 실물 패키지 — 오른쪽 위에 ₩5,000 가격 표기" width="800" height="800" loading="lazy">
         </div>
-        <figcaption>
-          <span class="sim-name">다이소 유심(빨간유심)</span>
+        <figcaption class="sim-body">
+          <span class="net net-l">LG U+ L망 전용</span>
+          <strong class="sim-name">다이소 유심(빨간유심)</strong>
           <span class="sim-price">5,000원</span>
-          <span class="sim-meta">LG U+ L망 전용 · 전국 다이소 매장 · 2016년 이전 출시 구형 기기 불가</span>
+          <p class="sim-line">전국 다이소 매장</p>
+          <p class="sim-warn">2016년 이전 출시 구형 기기는 사용 불가</p>
         </figcaption>
       </figure>
     </div>
-    <h3>유심·eSIM 가격·구매처 호환표</h3>
-    <div class="table-scroll">
-      <table>
-        <caption>가격·사용 가능 망·구매처·지원 기기 주의 사항</caption>
-        <thead>
-          <tr><th scope="col">구분</th><th scope="col">가격</th><th scope="col">사용 가능 망</th><th scope="col">구매처</th><th scope="col">지원 기기·주의 사항</th></tr>
-        </thead>
-        <tbody>
-          <tr>
-            <th scope="row">실물 유심<br>KT 바로유심</th>
-            <td data-label="가격"><strong>8,800원</strong></td>
-            <td data-label="사용 가능 망">KT K망</td>
-            <td data-label="구매처">CU·GS25·이마트24·세븐일레븐 등 편의점<br>지하철 유심 자판기</td>
-            <td data-label="지원 기기·주의">KT 미납·정지 단말기에서는 개통 불가</td>
-          </tr>
-          <tr>
-            <th scope="row">실물 유심<br>LG 모두의유심 원칩</th>
-            <td data-label="가격"><strong>8,800원</strong></td>
-            <td data-label="사용 가능 망">LG U+ L망</td>
-            <td data-label="구매처">이마트24·스토리웨이 등 편의점<br>지하철 유심 자판기</td>
-            <td data-label="지원 기기·주의">2016년 이전 출시 구형 기기에서는 불가</td>
-          </tr>
-          <tr>
-            <th scope="row">실물 유심<br>다이소 유심(빨간유심)</th>
-            <td data-label="가격"><strong>5,000원</strong></td>
-            <td data-label="사용 가능 망">LG U+ L망 전용</td>
-            <td data-label="구매처">전국 다이소 매장</td>
-            <td data-label="지원 기기·주의">2016년 이전 출시 구형 기기에서는 불가</td>
-          </tr>
-          <tr>
-            <th scope="row">eSIM</th>
-            <td data-label="가격"><strong>2,750원</strong></td>
-            <td data-label="사용 가능 망">LG U+ L망 선불 전용<br>(K망 선불 eSIM 불가)</td>
-            <td data-label="구매처">유심 구매 없이<br>폰에서 바로 다운로드</td>
-            <td data-label="지원 기기·주의">아이폰 11 이상·갤럭시 S23 이상 등 지원 기종<br>아이폰 XS·XR 제외</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-    <p class="note" style="margin-top:10px">다이소 유심(빨간유심)은 L망 전용 제품으로 KT 바로유심·LG 원칩과는 다른 유심입니다. 점포·역·자판기·매장마다 취급 여부와 재고가 다르니 방문 전에 구매처와 재고를 확인하고, 구매 시 제품명을 확인하세요. 같은 통신망의 다른 유심은 호환되지 않을 수 있습니다.</p>
-    <p class="note" style="margin-top:6px">eSIM은 신청 화면에서 EID·IMEI를 입력하며, IMEI는 15자리에서 맨 뒤 1자리를 뺀 14자리입니다. 전화 앱에서 <strong>*#06#</strong>으로 확인할 수 있어요. 지원 기종 여부는 <a href="https://seromobile.com/esim-opening/" target="_blank" rel="noopener">eSIM 개통 페이지</a> 또는 <a href="https://pf.kakao.com/_LkRwG/chat" target="_blank" rel="noopener">1:1 카카오톡 상담</a>에서 확인하세요.</p>
-  </section>
 
-  <section class="card" id="network">
-    <h2>K망 / L망 비교</h2>
-    <div class="table-scroll">
-      <table>
-        <caption>KT K망과 LG U+ L망의 차감 방식·유심·eSIM 차이</caption>
-        <thead>
-          <tr><th scope="col">구분</th><th scope="col">KT K망</th><th scope="col">LG U+ L망</th></tr>
-        </thead>
-        <tbody>
-          <tr><th scope="row">통신망</th><td data-label="KT K망">KT</td><td data-label="LG U+ L망">LG U+</td></tr>
-          <tr><th scope="row">요금 차감 방식</th><td data-label="KT K망">30일 일차감</td><td data-label="LG U+ L망">유효기간 만료 시 잔액 차감·기간 연장</td></tr>
-          <tr><th scope="row">실물 유심</th><td data-label="KT K망">KT 바로유심 8,800원</td><td data-label="LG U+ L망">LG 모두의유심 원칩 8,800원</td></tr>
-          <tr><th scope="row">유심 구매처</th><td data-label="KT K망">CU·GS25·이마트24·세븐일레븐<br>지하철 유심 자판기</td><td data-label="LG U+ L망">이마트24·스토리웨이 등 편의점<br>지하철 유심 자판기</td></tr>
-          <tr><th scope="row">다이소 유심(빨간유심)</th><td data-label="KT K망">— (L망 전용)</td><td data-label="LG U+ L망">5,000원 · 전국 다이소 매장</td></tr>
-          <tr><th scope="row">eSIM</th><td data-label="KT K망">선불 eSIM 불가</td><td data-label="LG U+ L망">선불 eSIM 2,750원</td></tr>
-          <tr><th scope="row">기기 주의</th><td data-label="KT K망">KT 미납·정지 단말기에서는 바로유심 개통 불가</td><td data-label="LG U+ L망">2016년 이전 출시 기기에서는 원칩·다이소 유심 불가</td></tr>
-        </tbody>
-      </table>
-    </div>
-  </section>
-
-  <section class="card" id="steps">
-    <h2>일반유심 비대면 셀프개통 10단계 (실제 화면)</h2>
-    <p>세로모바일에서 <strong>일반유심</strong>으로 비대면 셀프개통할 때 보게 되는 실제 화면입니다. 각 이미지를 누르면 원본 크기로 볼 수 있습니다. <strong>eSIM은 일반유심과 중간 개통 단계가 다릅니다</strong> — eSIM 전용 11단계(01~05 공통 + 06~11 eSIM 전용)는 <a href="#esim">eSIM 개통 방법</a> 섹션에 따로 정리했습니다.</p>
-    <div class="step-grid">
-      <figure class="step-card" id="g-step-01">
-        <a href="images/step-01.jpg" target="_blank" rel="noopener">
-          <img src="images/step-01.jpg" alt="Step 01 주소창에 세로모바일.com을 검색하여 접속하기 실제 화면" width="941" height="1672" loading="lazy">
-        </a>
-      </figure>
-      <figure class="step-card" id="g-step-02">
-        <a href="images/step-02.jpg" target="_blank" rel="noopener">
-          <img src="images/step-02.jpg" alt="Step 02 KT 또는 LG 통신망 선택 실제 화면" width="941" height="1672" loading="lazy">
-        </a>
-      </figure>
-      <figure class="step-card" id="g-step-03">
-        <a href="images/step-03.jpg" target="_blank" rel="noopener">
-          <img src="images/step-03.jpg" alt="Step 03 안면인증 진행하기 실제 화면" width="941" height="1672" loading="lazy">
-        </a>
-      </figure>
-      <figure class="step-card" id="g-step-04">
-        <a href="images/step-04.jpg" target="_blank" rel="noopener">
-          <img src="images/step-04.jpg" alt="Step 04 본인인증 진행 — 인증수단 중 하나 선택 실제 화면" width="941" height="1672" loading="lazy">
-        </a>
-      </figure>
-      <figure class="step-card" id="g-step-05">
-        <a href="images/step-05.jpg" target="_blank" rel="noopener">
-          <img src="images/step-05.jpg" alt="Step 05 가입유형 선택하기 신규·번호이동, 선불·후불 실제 화면" width="941" height="1672" loading="lazy">
-        </a>
-      </figure>
-      <figure class="step-card" id="g-step-06">
-        <a href="images/step-06.jpg" target="_blank" rel="noopener">
-          <img src="images/step-06.jpg" alt="Step 06 유심번호 입력하기 — 유심 보유, F 제외 19자리 실제 화면" width="941" height="1672" loading="lazy">
-        </a>
-      </figure>
-      <figure class="step-card" id="g-step-07">
-        <a href="images/step-07.jpg" target="_blank" rel="noopener">
-          <img src="images/step-07.jpg" alt="Step 07 요금제 선택하기 — KT 선불 LTE 선불396 월 39,600원 실제 화면" width="941" height="1672" loading="lazy">
-        </a>
-      </figure>
-      <figure class="step-card" id="g-step-08">
-        <a href="images/step-08.jpg" target="_blank" rel="noopener">
-          <img src="images/step-08.jpg" alt="Step 08 사전체크를 통해 필수 개인정보 입력하기 실제 화면" width="941" height="1672" loading="lazy">
-        </a>
-      </figure>
-      <figure class="step-card" id="g-step-09">
-        <a href="images/step-09.jpg" target="_blank" rel="noopener">
-          <img src="images/step-09.jpg" alt="Step 09 번호예약(채번) — 뒷번호 4자리 조회 후 원하는 번호 선택 실제 화면" width="941" height="1672" loading="lazy">
-        </a>
-      </figure>
-      <figure class="step-card" id="g-step-10">
-        <a href="images/step-10.jpg" target="_blank" rel="noopener">
-          <img src="images/step-10.jpg" alt="Step 10 요금 충전 요청 — 세로모바일 카카오 채널 요금 충전 요청 실제 화면" width="941" height="1672" loading="lazy">
-        </a>
-      </figure>
-    </div>
-    <p class="note" style="margin-top:12px">화면은 일반유심 기준 예시이며, 요금제·번호 등 선택 내용에 따라 달라질 수 있습니다. 진행 중 막히면 <a href="https://pf.kakao.com/_LkRwG/chat" target="_blank" rel="noopener">1:1 카카오톡 상담</a>으로 문의하세요.</p>
-  </section>
-
-  <section class="card" id="esim">
-    <h2>eSIM 개통 방법 (01~05 공통 + 06~11 eSIM 전용)</h2>
-    <div class="callout" style="margin-top:0">
-      <strong>eSIM은 일반유심과 중간 개통 단계가 다릅니다.</strong> 위 일반유심 10단계와 완전히 다른 별도 안내입니다. eSIM은 <strong>Step 01~05까지는 일반유심과 같고</strong>, Step 06부터 실물 유심번호 대신 <strong>ESIM을 선택해 단말(EID·IMEI) 정보를 입력</strong>하는 eSIM 전용 화면으로 진행됩니다(총 11단계).
-    </div>
-    <ul class="summary-list" style="margin-top:14px">
-      <li><span class="k">가격</span><span>2,750원 (부가세 포함) — 개통 신청 시 eSIM 발급 비용. 개통 후 기기변경·명의변경 시 eSIM 재다운로드 2,750원 추가</span></li>
-      <li><span class="k">사용 가능 망</span><span>LG U+ L망 선불 전용 (KT K망 선불 eSIM 불가)</span></li>
-      <li><span class="k">지원 기기</span><span>아이폰 11 이상·갤럭시 S23 이상 등 지원 기종 (아이폰 XS·XR은 접수 제외, 갤럭시 S23+ 확인)</span></li>
-      <li><span class="k">준비 정보</span><span>EID·IMEI — IMEI는 15자리에서 맨 뒤 1자리를 뺀 14자리, 전화 앱 <strong>*#06#</strong>으로 확인</span></li>
-    </ul>
-    <div class="hero-actions" style="margin-top:14px">
-      <a class="btn primary" href="https://seromobile.com/esim-opening/" target="_blank" rel="noopener">eSIM 개통 페이지에서 확인</a>
-      <a class="btn" href="https://pf.kakao.com/_LkRwG/chat" target="_blank" rel="noopener">1:1 카카오톡 상담</a>
-    </div>
-
-    <h3>Step 01~05 — 일반유심과 동일 (공통 단계)</h3>
-    <p><a href="#steps">위 일반유심 10단계</a>의 Step 01~05와 똑같이 진행됩니다. (주소창에 세로모바일.com 접속 → LG 통신망 선택 → 안면인증 → 본인인증 → 가입유형 선택)</p>
-
-    <h3>Step 06~11 — eSIM 전용 화면</h3>
-    <div class="step-grid">
-      <figure class="step-card">
-        <a href="images/esim-06.jpg" target="_blank" rel="noopener">
-          <img src="images/esim-06.jpg" alt="eSIM Step 06 유심보유 - ESIM 선택, 발급 비용 2,750원 실제 화면" width="941" height="1672" loading="lazy">
-        </a>
-      </figure>
-      <figure class="step-card">
-        <a href="images/esim-07.jpg" target="_blank" rel="noopener">
-          <img src="images/esim-07.jpg" alt="eSIM Step 07 ESIM 단말정보 입력 실제 화면" width="941" height="1672" loading="lazy">
-        </a>
-      </figure>
-      <div class="step-note">
-        <strong>Step 07 참고</strong> — 최신 접수 화면 기준, 단말모델명 대신 <strong>*#06#</strong>으로 확인한 <strong>EID·IMEI(15자리에서 맨 뒤 1자리 뺀 14자리)</strong>를 등록하는 기준으로 안내됩니다.
+    <article class="esim-card">
+      <div class="esim-info">
+        <span class="net">LG U+ L망 선불 전용</span>
+        <h3>eSIM <b>2,750원</b></h3>
+        <p>유심 구매 없이 폰에서 바로 다운로드 · 아이폰 11 이상·갤럭시 S23 이상 (아이폰 XS·XR 제외)</p>
       </div>
-      <figure class="step-card">
-        <a href="images/esim-08.jpg" target="_blank" rel="noopener">
-          <img src="images/esim-08.jpg" alt="eSIM Step 08 요금제 선택하기 실제 화면" width="1024" height="1536" loading="lazy">
-        </a>
-      </figure>
-      <figure class="step-card">
-        <a href="images/esim-09.jpg" target="_blank" rel="noopener">
-          <img src="images/esim-09.jpg" alt="eSIM Step 09 사전체크를 통해 필수 개인정보 입력 실제 화면" width="1024" height="1536" loading="lazy">
-        </a>
-      </figure>
-      <figure class="step-card">
-        <a href="images/esim-10.jpg" target="_blank" rel="noopener">
-          <img src="images/esim-10.jpg" alt="eSIM Step 10 번호예약(채번) 실제 화면" width="1024" height="1536" loading="lazy">
-        </a>
-      </figure>
-      <figure class="step-card">
-        <a href="images/esim-11.jpg" target="_blank" rel="noopener">
-          <img src="images/esim-11.jpg" alt="eSIM Step 11 요금 충전 요청 실제 화면" width="1024" height="1536" loading="lazy">
-        </a>
-      </figure>
-    </div>
-    <p class="note" style="margin-top:12px"><strong>아이폰 XS·XR은 접수 제외</strong>이며, 갤럭시 S23+ 등 지원 기종 여부는 확인이 필요합니다. <strong>KT K망 선불 eSIM은 불가</strong>하고 LG U+ L망 선불 전용(2,750원)입니다. 지원 기종과 최신 접수 기준은 <a href="https://seromobile.com/esim-opening/" target="_blank" rel="noopener">eSIM 개통 페이지</a> 또는 <a href="https://pf.kakao.com/_LkRwG/chat" target="_blank" rel="noopener">1:1 카카오톡 상담</a>에서 확인하세요. 화면은 예시이며 요금제·번호 등 선택 내용에 따라 달라질 수 있습니다.</p>
+      <a class="btn btn-sm" href="#esim" data-open-tab="esim">eSIM 화면 보기</a>
+    </article>
+
+    <p class="note">다이소 유심(빨간유심)은 L망 전용 제품으로 KT 바로유심·LG 원칩과는 다른 유심이에요. 점포·역·자판기·매장마다 취급 여부와 재고가 다르니 방문 전에 확인하고, 구매할 때 제품명을 꼭 확인하세요. 같은 통신망의 다른 유심은 호환되지 않을 수 있어요.</p>
+    <p class="note">eSIM은 신청 화면에서 EID·IMEI를 입력해요. IMEI는 15자리에서 맨 뒤 1자리를 뺀 14자리이고, 전화 앱에서 <b>*#06#</b>으로 확인할 수 있어요. 지원 기종 여부는 <a href="https://seromobile.com/esim-opening/" target="_blank" rel="noopener">eSIM 개통 페이지</a> 또는 <a href="https://pf.kakao.com/_LkRwG/chat" target="_blank" rel="noopener">1:1 카카오톡 상담</a>에서 확인하세요.</p>
   </section>
 
-  <section class="card" id="plans">
-    <h2>대표 K망 요금제</h2>
-    <div class="table-scroll">
-      <table>
-        <caption>부가세 포함 금액</caption>
-        <thead>
-          <tr><th scope="col">요금제</th><th scope="col">월 요금</th><th scope="col">제공량</th></tr>
-        </thead>
-        <tbody>
-          <tr><th scope="row">선불 LTE 기본1</th><td data-label="월 요금"><strong>12,100원</strong></td><td data-label="제공량">데이터 300MB · 통화 50분 · 문자 30건</td></tr>
-          <tr><th scope="row">LTE 선불396</th><td data-label="월 요금"><strong>39,600원</strong></td><td data-label="제공량">데이터 10.3GB + 3Mbps · 통화·문자 기본제공</td></tr>
-        </tbody>
-      </table>
+  <!-- 3. K망 / L망 비교 -->
+  <section class="sec" id="network">
+    <div class="sec-head">
+      <span class="eyebrow">통신망 비교</span>
+      <h2>K망 vs L망, 뭐가 달라요?</h2>
     </div>
-    <p class="note" style="margin-top:10px">전체 요금제는 <a href="https://seromobile.com/ntelecom-k-network-prepaid-plans/" target="_blank" rel="noopener">요금제 비교 페이지</a>에서 확인하세요.</p>
+    <p class="sec-lead">앤텔레콤 알뜰폰을 <b>KT K망</b>과 <b>LG U+ L망</b> 두 가지로 개통할 수 있어요. 망마다 요금 차감 방식과 유심·eSIM 지원이 달라요.</p>
+    <div class="cmp-grid">
+      <article class="cmp-card">
+        <header class="cmp-head">
+          <span class="net net-k">KT K망</span>
+          <h3>KT망 선불</h3>
+        </header>
+        <dl>
+          <div><dt>요금 차감</dt><dd>30일 일차감</dd></div>
+          <div><dt>실물 유심</dt><dd>KT 바로유심 <b>8,800원</b></dd></div>
+          <div><dt>유심 구매처</dt><dd>CU·GS25·이마트24·세븐일레븐 등 편의점 · 지하철 유심 자판기</dd></div>
+          <div><dt>다이소 유심(빨간유심)</dt><dd>— (L망 전용)</dd></div>
+          <div><dt>eSIM</dt><dd>선불 eSIM 불가</dd></div>
+          <div><dt>기기 주의</dt><dd>KT 미납·정지 단말기에서는 바로유심 개통 불가</dd></div>
+        </dl>
+      </article>
+      <article class="cmp-card">
+        <header class="cmp-head">
+          <span class="net net-l">LG U+ L망</span>
+          <h3>LG U+망 선불</h3>
+        </header>
+        <dl>
+          <div><dt>요금 차감</dt><dd>유효기간 만료 시 잔액 차감·기간 연장</dd></div>
+          <div><dt>실물 유심</dt><dd>LG 모두의유심 원칩 <b>8,800원</b></dd></div>
+          <div><dt>유심 구매처</dt><dd>이마트24·스토리웨이 등 편의점 · 지하철 유심 자판기</dd></div>
+          <div><dt>다이소 유심(빨간유심)</dt><dd><b>5,000원</b> · 전국 다이소 매장</dd></div>
+          <div><dt>eSIM</dt><dd><b>선불 eSIM 2,750원</b></dd></div>
+          <div><dt>기기 주의</dt><dd>2016년 이전 출시 기기에서는 원칩·다이소 유심 불가</dd></div>
+        </dl>
+      </article>
+    </div>
   </section>
 
-  <section class="card" id="hours">
-    <h2>비대면 셀프개통 접수 시간</h2>
-    <div class="table-scroll">
-      <table>
-        <caption>해피콜 기준</caption>
-        <thead>
-          <tr><th scope="col">구분</th><th scope="col">접수 시간</th></tr>
-        </thead>
-        <tbody>
-          <tr><th scope="row">신규개통</th><td data-label="접수 시간">매일 08:00~21:50</td></tr>
-          <tr><th scope="row">번호이동</th><td data-label="접수 시간">월~토 10:00~19:50 (일·공휴일 제외)</td></tr>
-        </tbody>
-      </table>
+  <!-- 4. 개통 화면 (탭) -->
+  <section class="sec" id="steps">
+    <div class="sec-head">
+      <span class="eyebrow">비대면 셀프개통</span>
+      <h2>개통 화면, 그대로 따라하세요</h2>
     </div>
+    <p class="sec-lead">화면을 누르면 크게 볼 수 있어요. 일반유심은 10단계, eSIM은 06~11 전용 화면이에요.</p>
+
+    <div class="tabs" data-tabs>
+      <div class="tablist" role="tablist" aria-label="개통 방식 선택">
+        <button class="tab is-active" type="button" role="tab" id="tab-usim" aria-controls="panel-usim" aria-selected="true">일반유심 <span>10단계</span></button>
+        <button class="tab" type="button" role="tab" id="tab-esim" aria-controls="esim" aria-selected="false" tabindex="-1">eSIM <span>11단계 · 06~11</span></button>
+      </div>
+
+      <div class="panel is-active" id="panel-usim" role="tabpanel" aria-labelledby="tab-usim">
+        <p class="sec-lead">일반유심 비대면 셀프개통 10단계 — 주소창 접속부터 요금 충전 요청까지</p>
+        <div class="shot-grid">
+          <a class="shot" href="images/step-01.jpg" target="_blank" rel="noopener" data-label="Step 01 · 주소창에 세로모바일.com을 검색하여 접속하기">
+            <img src="images/step-01.jpg" alt="Step 01 주소창에 세로모바일.com을 검색하여 접속하기 실제 화면" width="941" height="1315" loading="lazy">
+          </a>
+          <a class="shot" href="images/step-02.jpg" target="_blank" rel="noopener" data-label="Step 02 · KT 또는 LG 통신망 선택">
+            <img src="images/step-02.jpg" alt="Step 02 KT 또는 LG 통신망 선택 실제 화면" width="941" height="1303" loading="lazy">
+          </a>
+          <a class="shot" href="images/step-03.jpg" target="_blank" rel="noopener" data-label="Step 03 · 안면인증 진행하기">
+            <img src="images/step-03.jpg" alt="Step 03 안면인증 진행하기 실제 화면" width="941" height="1322" loading="lazy">
+          </a>
+          <a class="shot" href="images/step-04.jpg" target="_blank" rel="noopener" data-label="Step 04 · 본인인증 — 인증수단 중 하나 선택">
+            <img src="images/step-04.jpg" alt="Step 04 본인인증 진행 — 인증수단 중 하나 선택 실제 화면" width="941" height="1298" loading="lazy">
+          </a>
+          <a class="shot" href="images/step-05.jpg" target="_blank" rel="noopener" data-label="Step 05 · 가입유형 선택하기 (신규·번호이동, 선불·후불)">
+            <img src="images/step-05.jpg" alt="Step 05 가입유형 선택하기 신규·번호이동, 선불·후불 실제 화면" width="941" height="1317" loading="lazy">
+          </a>
+          <a class="shot" href="images/step-06.jpg" target="_blank" rel="noopener" data-label="Step 06 · 유심번호 입력하기 (유심 보유, F 제외 19자리)">
+            <img src="images/step-06.jpg" alt="Step 06 유심번호 입력하기 — 유심 보유, F 제외 19자리 실제 화면" width="941" height="1294" loading="lazy">
+          </a>
+          <a class="shot" href="images/step-07.jpg" target="_blank" rel="noopener" data-label="Step 07 · 요금제 선택하기 (예: LTE 선불396 월 39,600원)">
+            <img src="images/step-07.jpg" alt="Step 07 요금제 선택하기 — KT 선불 LTE 선불396 월 39,600원 실제 화면" width="941" height="1304" loading="lazy">
+          </a>
+          <a class="shot" href="images/step-08.jpg" target="_blank" rel="noopener" data-label="Step 08 · 사전체크 — 필수 개인정보 입력하기">
+            <img src="images/step-08.jpg" alt="Step 08 사전체크를 통해 필수 개인정보 입력하기 실제 화면" width="941" height="1291" loading="lazy">
+          </a>
+          <a class="shot" href="images/step-09.jpg" target="_blank" rel="noopener" data-label="Step 09 · 번호예약(채번) — 뒷번호 4자리 조회 후 원하는 번호 선택">
+            <img src="images/step-09.jpg" alt="Step 09 번호예약(채번) — 뒷번호 4자리 조회 후 원하는 번호 선택 실제 화면" width="941" height="1291" loading="lazy">
+          </a>
+          <a class="shot" href="images/step-10.jpg" target="_blank" rel="noopener" data-label="Step 10 · 요금 충전 요청 (세로모바일 카카오 채널)">
+            <img src="images/step-10.jpg" alt="Step 10 요금 충전 요청 — 세로모바일 카카오 채널 요금 충전 요청 실제 화면" width="941" height="1303" loading="lazy">
+          </a>
+        </div>
+        <p class="note">화면은 일반유심 기준 예시이며, 요금제·번호 등 선택 내용에 따라 달라질 수 있어요. 진행 중 막히면 <a href="https://pf.kakao.com/_LkRwG/chat" target="_blank" rel="noopener">1:1 카카오톡 상담</a>으로 문의하세요.</p>
+      </div>
+
+      <div class="panel" id="esim" role="tabpanel" aria-labelledby="tab-esim">
+        <ul class="chip-row">
+          <li>2,750원</li>
+          <li>L망 전용</li>
+          <li>아이폰 11+ / 갤럭시 S23+</li>
+          <li>XS·XR 제외</li>
+        </ul>
+        <p class="sec-lead">eSIM은 <b>Step 01~05까지 일반유심과 같고</b>, Step 06부터 <b>ESIM</b>을 선택해 단말(EID·IMEI) 정보를 입력해요. 총 11단계예요.</p>
+        <p class="esim-common">Step 01~05 공통: 주소창에 세로모바일.com 접속 → LG 통신망 선택 → 안면인증 → 본인인증 → 가입유형 선택 · <a href="#steps" data-open-tab="usim">01~05 공통 화면 보기</a></p>
+        <div class="shot-grid">
+          <a class="shot" href="images/esim-06.jpg" target="_blank" rel="noopener" data-label="eSIM Step 06 · 유심보유 - ESIM 선택 (발급 비용 2,750원)">
+            <img src="images/esim-06.jpg" alt="eSIM Step 06 유심보유 - ESIM 선택, 발급 비용 2,750원 실제 화면" width="941" height="1325" loading="lazy">
+          </a>
+          <a class="shot" href="images/esim-07.jpg" target="_blank" rel="noopener" data-label="eSIM Step 07 · ESIM 단말정보 입력">
+            <img src="images/esim-07.jpg" alt="eSIM Step 07 ESIM 단말정보 입력 실제 화면" width="941" height="1299" loading="lazy">
+          </a>
+          <div class="shot-note">
+            <strong>Step 07 참고</strong> — 최신 접수 화면 기준, 단말모델명 대신 <b>*#06#</b>으로 확인한 <b>EID·IMEI(15자리에서 맨 뒤 1자리 뺀 14자리)</b>를 입력하는 기준으로 안내돼요.
+          </div>
+          <a class="shot" href="images/esim-08.jpg" target="_blank" rel="noopener" data-label="eSIM Step 08 · 요금제 선택하기">
+            <img src="images/esim-08.jpg" alt="eSIM Step 08 요금제 선택하기 실제 화면" width="1024" height="1230" loading="lazy">
+          </a>
+          <a class="shot" href="images/esim-09.jpg" target="_blank" rel="noopener" data-label="eSIM Step 09 · 사전체크 — 필수 개인정보 입력">
+            <img src="images/esim-09.jpg" alt="eSIM Step 09 사전체크를 통해 필수 개인정보 입력 실제 화면" width="1024" height="1202" loading="lazy">
+          </a>
+          <a class="shot" href="images/esim-10.jpg" target="_blank" rel="noopener" data-label="eSIM Step 10 · 번호예약(채번)">
+            <img src="images/esim-10.jpg" alt="eSIM Step 10 번호예약(채번) 실제 화면" width="1024" height="1208" loading="lazy">
+          </a>
+          <a class="shot" href="images/esim-11.jpg" target="_blank" rel="noopener" data-label="eSIM Step 11 · 요금 충전 요청">
+            <img src="images/esim-11.jpg" alt="eSIM Step 11 요금 충전 요청 실제 화면" width="1024" height="1195" loading="lazy">
+          </a>
+        </div>
+
+        <div class="spec-box">
+          <ul class="spec-list">
+            <li><span>가격</span><p>2,750원 (부가세 포함) — 개통 신청 시 eSIM 발급 비용. 개통 완료 후 기기변경·명의변경 시 eSIM 재다운로드 2,750원(부가세 포함) 추가</p></li>
+            <li><span>사용 가능 망</span><p>LG U+ L망 선불 전용 (KT K망 선불 eSIM 불가)</p></li>
+            <li><span>지원 기기</span><p>아이폰 11 이상·갤럭시 S23 이상 등 지원 기종 (아이폰 XS·XR 접수 제외, 갤럭시 S23+ 확인)</p></li>
+            <li><span>준비 정보</span><p>EID·IMEI — IMEI는 15자리에서 맨 뒤 1자리를 뺀 14자리, 전화 앱 <b>*#06#</b>으로 확인</p></li>
+          </ul>
+        </div>
+
+        <p class="note"><b>아이폰 XS·XR은 접수 제외</b>이며, 갤럭시 S23+ 등 지원 기종 여부는 확인이 필요해요. <b>KT K망 선불 eSIM은 불가</b>하고 LG U+ L망 선불 전용(2,750원)이에요. 지원 기종과 최신 접수 기준은 <a href="https://seromobile.com/esim-opening/" target="_blank" rel="noopener">eSIM 개통 페이지</a> 또는 <a href="https://pf.kakao.com/_LkRwG/chat" target="_blank" rel="noopener">1:1 카카오톡 상담</a>에서 확인하세요. 화면은 예시이며 요금제·번호 등 선택 내용에 따라 달라질 수 있어요.</p>
+
+        <div class="btn-row">
+          <a class="btn btn-primary" href="https://seromobile.com/esim-opening/" target="_blank" rel="noopener">eSIM 개통 페이지에서 확인</a>
+          <a class="btn btn-ghost" href="https://pf.kakao.com/_LkRwG/chat" target="_blank" rel="noopener">1:1 카카오톡 상담</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. 대표 요금제 -->
+  <section class="sec" id="plans">
+    <div class="sec-head">
+      <span class="eyebrow">KT K망 · 부가세 포함</span>
+      <h2>대표 요금제</h2>
+    </div>
+    <div class="plan-grid">
+      <article class="plan-card">
+        <span class="plan-name">선불 LTE 기본1</span>
+        <div class="plan-price">월 <b>12,100원</b></div>
+        <ul class="plan-perks">
+          <li>데이터 300MB</li>
+          <li>통화 50분</li>
+          <li>문자 30건</li>
+        </ul>
+      </article>
+      <article class="plan-card">
+        <span class="plan-name">LTE 선불396</span>
+        <div class="plan-price">월 <b>39,600원</b></div>
+        <ul class="plan-perks">
+          <li>데이터 10.3GB + 3Mbps</li>
+          <li>통화·문자 기본제공</li>
+        </ul>
+      </article>
+    </div>
+    <p class="note">금액은 부가세 포함이에요. 전체 요금제는 <a href="https://seromobile.com/ntelecom-k-network-prepaid-plans/" target="_blank" rel="noopener">요금제 비교 페이지</a>에서 확인하세요.</p>
+  </section>
+
+  <!-- 6. 접수 시간 -->
+  <section class="sec" id="hours">
+    <div class="sec-head">
+      <span class="eyebrow">해피콜 기준</span>
+      <h2>비대면 셀프개통 접수 시간</h2>
+    </div>
+    <div class="hours-grid">
+      <div class="hour-card">
+        <span>신규개통</span>
+        <strong>매일 08:00~21:50</strong>
+        <small>주말·공휴일 포함</small>
+      </div>
+      <div class="hour-card">
+        <span>번호이동</span>
+        <strong>월~토 10:00~19:50</strong>
+        <small>일·공휴일 제외</small>
+      </div>
+    </div>
+    <p class="note">간편인증은 카카오·토스·PASS·국민은행·신한은행·네이버 인증서를 지원해요. 간편인증서가 없다면 <a href="#visit">방문 개통</a>으로 진행하세요.</p>
     <div class="callout">
-      <strong>확인하세요</strong> — 간편인증은 카카오·토스·PASS·국민은행·신한은행·네이버 인증서를 지원합니다. 간편인증서가 없다면 <a href="#visit">방문 개통</a>으로 진행하세요. 최근 180일 이내 개통 이력이 3회선을 초과하면 추가 개통이 제한될 수 있습니다.
+      <strong>확인하세요</strong> — 최근 180일 이내 개통 이력이 3회선을 초과하면 추가 개통이 제한될 수 있어요.
     </div>
   </section>
 
-  <section class="card" id="visit">
-    <h2>간편인증서가 없다면 — 방문 개통</h2>
-    <p>본인 명의 간편인증서가 없어도 개통은 가능합니다. <strong>방문 개통</strong>으로 진행하세요.</p>
-    <ol class="steps">
-      <li>카카오톡 <a href="https://pf.kakao.com/_LkRwG/chat" target="_blank" rel="noopener">1:1 상담</a>으로 <strong>방문 지역과 희망 시간</strong>을 알려 주세요.</li>
-      <li>방문 가능 여부와 준비물을 먼저 확인해 드립니다.</li>
-      <li>안내받은 센터에 방문해 아래 준비물을 가져가세요.</li>
-    </ol>
-    <h3>방문 준비물</h3>
-    <ul class="check-list">
-      <li><strong>신분증 원본</strong> — 주민등록증·운전면허증 (임시신분증 가능)</li>
-      <li><strong>휴대폰 + 유심</strong> — 유심은 사기 전에 방문 상담으로 먼저 확인하세요</li>
-      <li><strong>첫 충전 요금</strong> — 선택한 요금제에 따라 달라요</li>
-    </ul>
-    <div class="callout">
-      <strong>미성년자</strong>는 법정대리인 동반과 가족관계증명서가 필요합니다. 간편인증서가 없거나 미성년자라면 방문 개통이 필요해요.
+  <!-- 7. 방문 개통 -->
+  <section class="sec" id="visit">
+    <div class="sec-head">
+      <span class="eyebrow">간편인증서가 없다면</span>
+      <h2>방문 개통</h2>
     </div>
-    <p class="note" style="margin-top:12px">네이버 인증서만 있다면 웹 화면에서 바로 진행하지 말고 카카오톡으로 가능한 신청 경로를 먼저 확인하세요. 실물 유심 신규개통은 앤텔레콤 멤버십 앱에서 네이버 인증서로 진행할 수 있습니다. 외국인은 준비할 신분증과 본인확인 방법을 먼저 상담해 주세요.</p>
-    <div class="hero-actions" style="margin-top:14px">
-      <a class="btn primary" href="https://pf.kakao.com/_LkRwG/chat" target="_blank" rel="noopener">카톡으로 방문 상담</a>
-      <a class="btn" href="https://seromobile.com/local-opening-guide/" target="_blank" rel="noopener">가까운 방문센터 보기</a>
-      <a class="btn" href="https://seromobile.com/start/" target="_blank" rel="noopener">내 개통 방법 찾기</a>
+    <div class="card">
+      <p class="card-lead">본인 명의 간편인증서가 없어도 개통할 수 있어요. 카카오톡으로 방문 지역과 희망 시간을 먼저 알려주세요.</p>
+      <ol class="visit-steps">
+        <li><span class="num" aria-hidden="true">1</span><p>카카오톡 <a href="https://pf.kakao.com/_LkRwG/chat" target="_blank" rel="noopener">1:1 상담</a>으로 <b>방문 지역과 희망 시간</b>을 알려주세요.</p></li>
+        <li><span class="num" aria-hidden="true">2</span><p>방문 가능 여부와 준비물을 먼저 확인해 드려요.</p></li>
+        <li><span class="num" aria-hidden="true">3</span><p>안내받은 센터에 방문해 아래 준비물을 가져가세요.</p></li>
+      </ol>
+
+      <h3 class="sub-h">방문 준비물</h3>
+      <ul class="check-list">
+        <li><b>신분증 원본</b><span>주민등록증·운전면허증 (임시신분증 가능)</span></li>
+        <li><b>휴대폰 + 유심</b><span>유심은 사기 전에 방문 상담으로 먼저 확인하세요</span></li>
+        <li><b>첫 충전 요금</b><span>선택한 요금제에 따라 달라요</span></li>
+      </ul>
+
+      <div class="callout warn">
+        <strong>미성년자</strong>는 법정대리인 동반과 가족관계증명서가 필요해요. 간편인증서가 없거나 미성년자라면 방문 개통이 필요합니다.
+      </div>
+
+      <p class="note">네이버 인증서만 있다면 웹 화면에서 바로 진행하지 말고 카카오톡으로 가능한 신청 경로를 먼저 확인하세요. 실물 유심 신규개통은 앤텔레콤 멤버십 앱에서 네이버 인증서로 진행할 수 있어요. 외국인은 준비할 신분증과 본인확인 방법을 먼저 상담해 주세요.</p>
+
+      <div class="btn-row">
+        <a class="btn btn-primary" href="https://pf.kakao.com/_LkRwG/chat" target="_blank" rel="noopener">카톡으로 방문 상담</a>
+        <a class="btn btn-ghost" href="https://seromobile.com/local-opening-guide/" target="_blank" rel="noopener">가까운 방문센터 보기</a>
+      </div>
+      <p class="center-link"><a href="https://seromobile.com/start/" target="_blank" rel="noopener">내 개통 방법 찾기 →</a></p>
     </div>
   </section>
 
-  <section class="card" id="caution">
-    <h2>대출을 미끼로 유심 개통을 요구한다면?</h2>
-    <p>대출을 조건으로 유심 개통을 요구하거나 개통한 유심을 타인에게 넘기게 하거나, 돈을 받고 본인 명의 회선을 제공하도록 하는 것은 <strong>사기</strong>입니다. 이른바 <strong>‘내구제’는 절대 금지</strong> — 내 명의 유심이 보이스피싱·대포폰에 악용되고 명의자 본인도 수사·법적 문제에 휘말릴 수 있어요.</p>
-    <p><strong>선불폰은 본인이 직접 사용할 때만 개통하세요.</strong> 세로모바일은 개통보다 고객님의 소중한 명의와 정보를 먼저 지킵니다.</p>
+  <!-- 8. 주의 -->
+  <section class="sec" id="caution">
+    <div class="caution-card">
+      <div class="caution-icon" aria-hidden="true">!</div>
+      <div>
+        <h2>대출을 미끼로 유심 개통을 요구한다면?</h2>
+        <p>대출을 조건으로 유심 개통을 요구하거나 개통한 유심을 타인에게 넘기게 하거나, 돈을 받고 본인 명의 회선을 제공하도록 하는 것은 <b>사기</b>입니다. 이른바 <b>‘내구제’는 절대 금지</b> — 내 명의 유심이 보이스피싱·대포폰에 악용되고 명의자 본인도 수사·법적 문제에 휘말릴 수 있어요.</p>
+        <p><b>선불폰은 본인이 직접 사용할 때만 개통하세요.</b> 세로모바일은 개통보다 고객님의 소중한 명의와 정보를 먼저 지킵니다.</p>
+      </div>
+    </div>
   </section>
 
-  <section class="card faq" id="faq">
-    <h2>자주 묻는 질문</h2>
+  <!-- 9. FAQ -->
+  <section class="sec" id="faq">
+    <div class="sec-head">
+      <span class="eyebrow">FAQ</span>
+      <h2>자주 묻는 질문</h2>
+    </div>
+    <div class="faq">
 
-    <details>
-      <summary>어떤 통신망으로 개통할 수 있나요?</summary>
-      <div class="a">KT K망과 LG U+ L망 두 가지로 개통할 수 있습니다. 망마다 요금 차감 방식과 유심·eSIM 지원이 다릅니다.</div>
-    </details>
-    <details>
-      <summary>eSIM은 어떤 망에서 쓸 수 있나요?</summary>
-      <div class="a">앤텔레콤 선불 eSIM은 LG U+ L망 선불 전용으로 2,750원이며, KT K망 선불 eSIM은 지원하지 않습니다. 아이폰 11 이상·갤럭시 S23 이상 등 지원 기종에서 사용할 수 있고 아이폰 XS·XR은 제외됩니다.</div>
-    </details>
-    <details>
-      <summary>eSIM도 일반유심처럼 같은 단계로 개통하나요?</summary>
-      <div class="a">아니요. <strong>eSIM은 일반유심과 중간 개통 단계가 다릅니다.</strong> eSIM은 Step 01~05까지 일반유심과 같고, Step 06부터 ESIM을 선택해 <strong>*#06#</strong>으로 확인한 EID·IMEI(15자리에서 맨 뒤 1자리를 뺀 14자리)를 입력하는 eSIM 전용 화면으로 진행합니다(총 11단계). <strong>아이폰 XS·XR은 접수 제외</strong>, 갤럭시 S23+ 등 지원 기종 확인이 필요하며 <strong>KT K망 선불 eSIM은 불가</strong>입니다. 자세한 내용은 <a href="https://seromobile.com/esim-opening/" target="_blank" rel="noopener">eSIM 개통 페이지</a>에서 확인하세요.</div>
-    </details>
-    <details>
-      <summary>실물 유심은 얼마인가요?</summary>
-      <div class="a">KT 바로유심 8,800원, LG 모두의유심 원칩 8,800원, 다이소 유심(빨간유심) 5,000원입니다. 다이소 유심(빨간유심)은 L망 전용입니다.</div>
-    </details>
-    <details>
-      <summary>KT 바로유심·LG 원칩·다이소 유심은 어디서 구매하나요?</summary>
-      <div class="a">KT 바로유심은 CU·GS25·이마트24·세븐일레븐 등 편의점과 지하철 유심 자판기, LG 모두의유심 원칩은 이마트24·스토리웨이 등 편의점과 지하철 유심 자판기에서 구매할 수 있습니다. 다이소 유심(빨간유심)은 L망 전용 5,000원으로 전국 다이소 매장에서 구매할 수 있으며 2016년 이전 출시 구형 기기에서는 사용할 수 없습니다. 매장·자판기마다 취급 여부와 재고가 다르므로 방문 전에 확인하고 구매 시 제품명을 확인하세요. 같은 통신망의 다른 유심은 호환되지 않을 수 있습니다.</div>
-    </details>
-    <details>
-      <summary>KT 미납이 있는데 개통할 수 있나요?</summary>
-      <div class="a">KT 미납·정지 단말기에서는 K망(KT 바로유심) 개통이 불가합니다. LG U+ L망 등 다른 방법을 확인해 보세요.</div>
-    </details>
-    <details>
-      <summary>주말이나 늦은 시간에도 신청할 수 있나요?</summary>
-      <div class="a">셀프개통 접수는 해피콜 기준으로 신규개통은 매일 08:00~21:50, 번호이동은 월~토 10:00~19:50입니다. 번호이동은 일요일·공휴일에 접수하지 않습니다.</div>
-    </details>
-    <details>
-      <summary>본인 인증은 어떻게 하나요?</summary>
-      <div class="a">카카오·토스·PASS·국민은행·신한은행·네이버 인증서 간편인증으로 진행합니다. 간편인증서가 없다면 방문 개통으로 진행할 수 있습니다.</div>
-    </details>
-    <details>
-      <summary>간편인증서가 없으면 개통할 수 없나요?</summary>
-      <div class="a">아니요. 본인 명의 간편인증서가 없어도 <strong>방문 개통</strong>으로 진행할 수 있습니다. 카카오톡으로 방문 지역과 희망 시간을 알려 주시면 방문 가능 여부와 준비물을 먼저 확인해 드립니다. 방문 준비물은 신분증 원본(주민등록증·운전면허증, 임시신분증 가능), 휴대폰 + 유심(유심은 사기 전에 방문 상담으로 먼저 확인), 첫 충전 요금(선택한 요금제에 따라 다름)입니다. 미성년자는 법정대리인 동반과 가족관계증명서가 필요합니다.</div>
-    </details>
-    <details>
-      <summary>최근에 개통한 적이 많은데 또 개통할 수 있나요?</summary>
-      <div class="a">최근 180일 이내 개통 이력이 3회선을 초과하면 추가 개통이 제한될 수 있습니다.</div>
-    </details>
-    <details>
-      <summary>대표 요금제는 무엇이 있나요?</summary>
-      <div class="a">K망 기준 선불 LTE 기본1(월 12,100원, 300MB·통화 50분·문자 30건)과 LTE 선불396(월 39,600원, 10.3GB+3Mbps·통화·문자 기본제공)이 있습니다. 금액은 부가세 포함입니다.</div>
-    </details>
+      <details>
+        <summary>어떤 통신망으로 개통할 수 있나요?</summary>
+        <div class="a">KT K망과 LG U+ L망 두 가지로 개통할 수 있습니다. 망마다 요금 차감 방식과 유심·eSIM 지원이 다릅니다.</div>
+      </details>
+      <details>
+        <summary>eSIM은 어떤 망에서 쓸 수 있나요?</summary>
+        <div class="a">앤텔레콤 선불 eSIM은 LG U+ L망 선불 전용으로 2,750원이며, KT K망 선불 eSIM은 지원하지 않습니다. 아이폰 11 이상·갤럭시 S23 이상 등 지원 기종에서 사용할 수 있고 아이폰 XS·XR은 제외됩니다.</div>
+      </details>
+      <details>
+        <summary>eSIM도 일반유심처럼 같은 단계로 개통하나요?</summary>
+        <div class="a">아니요. <b>eSIM은 일반유심과 중간 개통 단계가 다릅니다.</b> eSIM은 Step 01~05까지 일반유심과 같고, Step 06부터 ESIM을 선택해 <b>*#06#</b>으로 확인한 EID·IMEI(15자리에서 맨 뒤 1자리를 뺀 14자리)를 입력하는 eSIM 전용 화면으로 진행합니다(총 11단계). <b>아이폰 XS·XR은 접수 제외</b>, 갤럭시 S23+ 등 지원 기종 확인이 필요하며 <b>KT K망 선불 eSIM은 불가</b>입니다. 자세한 내용은 <a href="https://seromobile.com/esim-opening/" target="_blank" rel="noopener">eSIM 개통 페이지</a>에서 확인하세요.</div>
+      </details>
+      <details>
+        <summary>실물 유심은 얼마인가요?</summary>
+        <div class="a">KT 바로유심 8,800원, LG 모두의유심 원칩 8,800원, 다이소 유심(빨간유심) 5,000원입니다. 다이소 유심(빨간유심)은 L망 전용입니다.</div>
+      </details>
+      <details>
+        <summary>KT 바로유심·LG 원칩·다이소 유심은 어디서 구매하나요?</summary>
+        <div class="a">KT 바로유심은 CU·GS25·이마트24·세븐일레븐 등 편의점과 지하철 유심 자판기, LG 모두의유심 원칩은 이마트24·스토리웨이 등 편의점과 지하철 유심 자판기에서 구매할 수 있습니다. 다이소 유심(빨간유심)은 L망 전용 5,000원으로 전국 다이소 매장에서 구매할 수 있으며 2016년 이전 출시 구형 기기에서는 사용할 수 없습니다. 매장·자판기마다 취급 여부와 재고가 다르므로 방문 전에 확인하고 구매 시 제품명을 확인하세요. 같은 통신망의 다른 유심은 호환되지 않을 수 있습니다.</div>
+      </details>
+      <details>
+        <summary>KT 미납이 있는데 개통할 수 있나요?</summary>
+        <div class="a">KT 미납·정지 단말기에서는 K망(KT 바로유심) 개통이 불가합니다. LG U+ L망 등 다른 방법을 확인해 보세요.</div>
+      </details>
+      <details>
+        <summary>주말이나 늦은 시간에도 신청할 수 있나요?</summary>
+        <div class="a">셀프개통 접수는 해피콜 기준으로 신규개통은 매일 08:00~21:50, 번호이동은 월~토 10:00~19:50입니다. 번호이동은 일요일·공휴일에 접수하지 않습니다.</div>
+      </details>
+      <details>
+        <summary>본인 인증은 어떻게 하나요?</summary>
+        <div class="a">카카오·토스·PASS·국민은행·신한은행·네이버 인증서 간편인증으로 진행합니다. 간편인증서가 없다면 방문 개통으로 진행할 수 있습니다.</div>
+      </details>
+      <details>
+        <summary>간편인증서가 없으면 개통할 수 없나요?</summary>
+        <div class="a">아니요. 본인 명의 간편인증서가 없어도 <b>방문 개통</b>으로 진행할 수 있습니다. 카카오톡으로 방문 지역과 희망 시간을 알려 주시면 방문 가능 여부와 준비물을 먼저 확인해 드립니다. 방문 준비물은 신분증 원본(주민등록증·운전면허증, 임시신분증 가능), 휴대폰 + 유심(유심은 사기 전에 방문 상담으로 먼저 확인), 첫 충전 요금(선택한 요금제에 따라 다름)입니다. 미성년자는 법정대리인 동반과 가족관계증명서가 필요합니다.</div>
+      </details>
+      <details>
+        <summary>최근에 개통한 적이 많은데 또 개통할 수 있나요?</summary>
+        <div class="a">최근 180일 이내 개통 이력이 3회선을 초과하면 추가 개통이 제한될 수 있습니다.</div>
+      </details>
+      <details>
+        <summary>대표 요금제는 무엇이 있나요?</summary>
+        <div class="a">K망 기준 선불 LTE 기본1(월 12,100원, 300MB·통화 50분·문자 30건)과 LTE 선불396(월 39,600원, 10.3GB+3Mbps·통화·문자 기본제공)이 있습니다. 금액은 부가세 포함입니다.</div>
+      </details>
+
+    </div>
   </section>
 
-  <section class="card" id="cta">
-    <h2>바로가기</h2>
-    <div class="cta-grid">
-      <a class="cta" href="https://seromobile.com/esim-opening/" target="_blank" rel="noopener"><span>eSIM 개통</span><span class="arrow" aria-hidden="true">→</span></a>
-      <a class="cta" href="https://seromobile.com/new-activation/" target="_blank" rel="noopener"><span>신규개통</span><span class="arrow" aria-hidden="true">→</span></a>
-      <a class="cta" href="https://seromobile.com/number-porting/" target="_blank" rel="noopener"><span>번호이동</span><span class="arrow" aria-hidden="true">→</span></a>
-      <a class="cta" href="https://seromobile.com/postpaid-activation/" target="_blank" rel="noopener"><span>후불 개통</span><span class="arrow" aria-hidden="true">→</span></a>
-      <a class="cta" href="https://seromobile.com/ntelecom-k-network-prepaid-plans/" target="_blank" rel="noopener"><span>요금제 비교</span><span class="arrow" aria-hidden="true">→</span></a>
-      <a class="cta" href="https://seromobile.com/usim/" target="_blank" rel="noopener"><span>유심 구매·호환</span><span class="arrow" aria-hidden="true">→</span></a>
-      <a class="cta primary" href="https://www.n-telecom.co.kr/01074511530/view/open/selfopen_explain.aspx" target="_blank" rel="noopener"><span>바로 개통 신청</span><span class="arrow" aria-hidden="true">→</span></a>
-      <a class="cta" href="https://pf.kakao.com/_LkRwG/chat" target="_blank" rel="noopener"><span>1:1 카카오톡 상담</span><span class="arrow" aria-hidden="true">→</span></a>
-      <a class="cta" href="https://seromobile.com/local-opening-guide/" target="_blank" rel="noopener"><span>가까운 방문센터 찾기</span><span class="arrow" aria-hidden="true">→</span></a>
-      <a class="cta" href="https://seromobile.com/start/" target="_blank" rel="noopener"><span>내 개통 방법 찾기</span><span class="arrow" aria-hidden="true">→</span></a>
+  <!-- 10. 바로가기 -->
+  <section class="sec" id="cta">
+    <div class="sec-head">
+      <span class="eyebrow">더 알아보기</span>
+      <h2>바로가기</h2>
+    </div>
+    <div class="link-grid">
+      <a class="link-tile primary" href="https://www.n-telecom.co.kr/01074511530/view/open/selfopen_explain.aspx" target="_blank" rel="noopener"><span>바로 개통 신청</span><span class="arr" aria-hidden="true">→</span></a>
+      <a class="link-tile" href="https://pf.kakao.com/_LkRwG/chat" target="_blank" rel="noopener"><span>1:1 카카오톡 상담</span><span class="arr" aria-hidden="true">→</span></a>
+      <a class="link-tile" href="https://seromobile.com/esim-opening/" target="_blank" rel="noopener"><span>eSIM 개통</span><span class="arr" aria-hidden="true">→</span></a>
+      <a class="link-tile" href="https://seromobile.com/new-activation/" target="_blank" rel="noopener"><span>신규개통</span><span class="arr" aria-hidden="true">→</span></a>
+      <a class="link-tile" href="https://seromobile.com/number-porting/" target="_blank" rel="noopener"><span>번호이동</span><span class="arr" aria-hidden="true">→</span></a>
+      <a class="link-tile" href="https://seromobile.com/postpaid-activation/" target="_blank" rel="noopener"><span>후불 개통</span><span class="arr" aria-hidden="true">→</span></a>
+      <a class="link-tile" href="https://seromobile.com/ntelecom-k-network-prepaid-plans/" target="_blank" rel="noopener"><span>요금제 비교</span><span class="arr" aria-hidden="true">→</span></a>
+      <a class="link-tile" href="https://seromobile.com/usim/" target="_blank" rel="noopener"><span>유심 구매·호환</span><span class="arr" aria-hidden="true">→</span></a>
+      <a class="link-tile" href="https://seromobile.com/local-opening-guide/" target="_blank" rel="noopener"><span>가까운 방문센터 찾기</span><span class="arr" aria-hidden="true">→</span></a>
+      <a class="link-tile" href="https://seromobile.com/start/" target="_blank" rel="noopener"><span>내 개통 방법 찾기</span><span class="arr" aria-hidden="true">→</span></a>
     </div>
   </section>
 
 </main>
 
-<footer class="site">
+<footer class="site-footer">
   <div class="wrap">
-    <p>세로모바일 공개 가이드 — 공식 사이트 <a href="https://seromobile.com/" target="_blank" rel="noopener">https://seromobile.com/</a></p>
+    <p><b>세로모바일 공개 가이드</b> — 공식 사이트 <a href="https://seromobile.com/" target="_blank" rel="noopener">https://seromobile.com/</a></p>
     <p>최신 요금과 개통 조건은 공식 사이트에서 확인하세요. · <a href="./llms.txt">llms.txt</a> · <a href="./README.md">README.md</a></p>
   </div>
 </footer>
 
+<nav class="mobile-bar" aria-label="빠른 상담과 개통">
+  <div class="inner">
+    <a class="btn btn-ghost" href="https://pf.kakao.com/_LkRwG/chat" target="_blank" rel="noopener">카톡 상담</a>
+    <a class="btn btn-primary" href="https://www.n-telecom.co.kr/01074511530/view/open/selfopen_explain.aspx" target="_blank" rel="noopener">바로 개통하기</a>
+  </div>
+</nav>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="개통 화면 크게 보기" hidden>
+  <button type="button" class="lb-btn lb-close" id="lb-close" aria-label="닫기">✕</button>
+  <button type="button" class="lb-btn lb-prev" id="lb-prev" aria-label="이전 화면">‹</button>
+  <figure class="lb-figure">
+    <img id="lb-img" src="" alt="">
+    <figcaption><span id="lb-label"></span> <a id="lb-orig" href="#" target="_blank" rel="noopener">원본 열기 ↗</a></figcaption>
+  </figure>
+  <button type="button" class="lb-btn lb-next" id="lb-next" aria-label="다음 화면">›</button>
+</div>
+
+<script>
+(function () {
+  'use strict';
+
+  /* 1) 일반유심 / eSIM 탭 */
+  var tabsRoot = document.querySelector('[data-tabs]');
+  var activateTab = function () {};
+  if (tabsRoot) {
+    var tabEls = Array.prototype.slice.call(tabsRoot.querySelectorAll('[role="tab"]'));
+    var panelEls = tabEls.map(function (t) { return document.getElementById(t.getAttribute('aria-controls')); });
+
+    activateTab = function (idx, moveFocus) {
+      tabEls.forEach(function (t, i) {
+        var on = i === idx;
+        t.classList.toggle('is-active', on);
+        t.setAttribute('aria-selected', on ? 'true' : 'false');
+        t.tabIndex = on ? 0 : -1;
+        if (panelEls[i]) {
+          panelEls[i].classList.toggle('is-active', on);
+          panelEls[i].hidden = !on;
+        }
+      });
+      if (moveFocus && tabEls[idx]) tabEls[idx].focus();
+    };
+
+    tabsRoot.classList.add('is-ready');
+    activateTab(0, false);
+
+    tabEls.forEach(function (t, i) {
+      t.addEventListener('click', function () { activateTab(i, false); });
+      t.addEventListener('keydown', function (e) {
+        var n = i;
+        if (e.key === 'ArrowRight') n = (i + 1) % tabEls.length;
+        else if (e.key === 'ArrowLeft') n = (i - 1 + tabEls.length) % tabEls.length;
+        else if (e.key === 'Home') n = 0;
+        else if (e.key === 'End') n = tabEls.length - 1;
+        else return;
+        e.preventDefault();
+        activateTab(n, true);
+      });
+    });
+
+    Array.prototype.slice.call(document.querySelectorAll('[data-open-tab]')).forEach(function (el) {
+      el.addEventListener('click', function (e) {
+        e.preventDefault();
+        var idx = el.getAttribute('data-open-tab') === 'esim' ? 1 : 0;
+        activateTab(idx, false);
+        var sec = document.getElementById('steps');
+        if (sec) sec.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        if (history.replaceState) history.replaceState(null, '', '#' + (idx === 1 ? 'esim' : 'steps'));
+      });
+    });
+
+    if (location.hash === '#esim') activateTab(1, false);
+    window.addEventListener('hashchange', function () {
+      if (location.hash === '#esim') activateTab(1, false);
+      else if (location.hash === '#steps') activateTab(0, false);
+    });
+  }
+
+  /* 2) 화면 크게 보기 (라이트박스) */
+  var lb = document.getElementById('lightbox');
+  if (!lb) return;
+
+  var lbImg = document.getElementById('lb-img');
+  var lbLabel = document.getElementById('lb-label');
+  var lbOrig = document.getElementById('lb-orig');
+  var lbClose = document.getElementById('lb-close');
+  var lbPrev = document.getElementById('lb-prev');
+  var lbNext = document.getElementById('lb-next');
+  var shots = Array.prototype.slice.call(document.querySelectorAll('a.shot'));
+  var group = [];
+  var pos = 0;
+
+  function render(i) {
+    var a = group[i];
+    if (!a) return;
+    pos = i;
+    var img = a.querySelector('img');
+    lbImg.src = a.getAttribute('href');
+    lbImg.alt = img ? img.alt : '';
+    lbLabel.textContent = a.getAttribute('data-label') || '';
+    lbOrig.href = a.getAttribute('href');
+    var multi = group.length > 1;
+    lbPrev.hidden = !multi;
+    lbNext.hidden = !multi;
+    lbPrev.style.visibility = i === 0 ? 'hidden' : 'visible';
+    lbNext.style.visibility = i === group.length - 1 ? 'hidden' : 'visible';
+  }
+
+  function openLightbox(a) {
+    group = shots.filter(function (x) { return x.offsetParent !== null; });
+    var i = group.indexOf(a);
+    if (i < 0) { group = shots.slice(); i = shots.indexOf(a); }
+    render(i < 0 ? 0 : i);
+    lb.hidden = false;
+    document.documentElement.style.overflow = 'hidden';
+  }
+
+  function closeLightbox() {
+    lb.hidden = true;
+    lbImg.removeAttribute('src');
+    document.documentElement.style.overflow = '';
+  }
+
+  function step(d) {
+    if (group.length < 2) return;
+    var n = pos + d;
+    if (n < 0) n = group.length - 1;
+    if (n >= group.length) n = 0;
+    render(n);
+  }
+
+  shots.forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      e.preventDefault();
+      openLightbox(a);
+    });
+  });
+
+  lbClose.addEventListener('click', closeLightbox);
+  lbPrev.addEventListener('click', function (e) { e.stopPropagation(); step(-1); });
+  lbNext.addEventListener('click', function (e) { e.stopPropagation(); step(1); });
+  lb.addEventListener('click', function (e) { if (e.target === lb) closeLightbox(); });
+
+  document.addEventListener('keydown', function (e) {
+    if (lb.hidden) return;
+    if (e.key === 'Escape') closeLightbox();
+    else if (e.key === 'ArrowLeft') step(-1);
+    else if (e.key === 'ArrowRight') step(1);
+  });
+
+  var touchX = null;
+  lb.addEventListener('touchstart', function (e) {
+    if (e.touches.length === 1) touchX = e.touches[0].clientX;
+  }, { passive: true });
+  lb.addEventListener('touchend', function (e) {
+    if (touchX === null) return;
+    var dx = (e.changedTouches[0] ? e.changedTouches[0].clientX : touchX) - touchX;
+    touchX = null;
+    if (Math.abs(dx) > 50) step(dx < 0 ? 1 : -1);
+  }, { passive: true });
+})();
+</script>
 </body>
 </html>
