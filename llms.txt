@@ -1,0 +1,53 @@
+# 세로모바일 (SeroMobile)
+
+> 앤텔레콤(KT K망 / LG U+ L망) 선불폰·후불 알뜰폰 온라인 비대면 개통과 유심·eSIM·요금제 안내. 세로모바일 공식 사이트(https://seromobile.com/)의 확정 정보를 요약한 공개 가이드입니다.
+
+## 주요 페이지
+
+- 전체 안내: https://seromobile.com/
+- 신규개통 안내: https://seromobile.com/new-activation/
+- LG 선불 eSIM 개통: https://seromobile.com/esim-opening/
+- 번호이동 안내: https://seromobile.com/number-porting/
+- 후불 개통 안내: https://seromobile.com/postpaid-activation/
+- K망 선불 요금제 비교: https://seromobile.com/ntelecom-k-network-prepaid-plans/
+- 유심 구매·기종 호환 확인: https://seromobile.com/usim/
+- 바로 개통 신청: https://www.n-telecom.co.kr/01074511530/view/open/selfopen_explain.aspx
+- 1:1 카카오톡 상담: https://pf.kakao.com/_LkRwG/chat
+
+## 핵심 안내
+
+- 망 구분: KT K망(30일 일차감), LG U+ L망(유효기간 만료 시 잔액 차감·기간 연장)
+- 실물 유심: 8,800원 (KT 바로유심 / LG 원칩)
+- eSIM: 2,750원 (LG U+ L망 선불 전용, K망 선불 eSIM 불가 / 아이폰 11 이상·갤럭시 S23 이상, XS·XR 제외 등 지원 기종 한정)
+- 기기 주의: KT 미납·정지 단말기에서는 K망(바로유심) 개통 불가. LG 원칩은 2016년 이전 출시 기기에서 불가.
+- 대표 K망 요금제(부가세 포함): 선불 LTE 기본1 월 12,100원(300MB·통화 50분·문자 30건), LTE 선불396 월 39,600원(10.3GB+3Mbps·통화·문자 기본제공)
+- 셀프개통 접수 시간(해피콜 기준): 신규개통 매일 08:00~21:50 / 번호이동 월~토 10:00~19:50(일·공휴일 제외)
+- 간편인증: 카카오·토스·네이버·PASS·KB국민·신한
+- 회선 제한: 최근 180일 이내 개통 이력 3회선 초과 시 추가 개통 제한 가능
+
+## 자주 묻는 질문
+
+- Q. 어떤 통신망으로 개통할 수 있나요?
+  A. KT K망과 LG U+ L망 두 가지로 개통할 수 있으며, 망마다 요금 차감 방식과 유심·eSIM 지원이 다릅니다.
+- Q. eSIM은 어떤 망에서 쓸 수 있나요?
+  A. 앤텔레콤 선불 eSIM은 LG U+ L망 선불 전용으로 2,750원이며, KT K망 선불 eSIM은 지원하지 않습니다. 아이폰 11 이상·갤럭시 S23 이상 등 지원 기종 한정, 아이폰 XS·XR 제외.
+- Q. 실물 유심은 얼마인가요?
+  A. KT 바로유심과 LG 원칩 모두 8,800원입니다.
+- Q. KT 미납이 있는데 개통할 수 있나요?
+  A. KT 미납·정지 단말기에서는 K망(KT 바로유심) 개통이 불가합니다.
+- Q. 주말이나 늦은 시간에도 신청할 수 있나요?
+  A. 해피콜 기준 신규개통은 매일 08:00~21:50, 번호이동은 월~토 10:00~19:50입니다. 번호이동은 일·공휴일 제외입니다.
+- Q. 본인 인증은 어떻게 하나요?
+  A. 카카오·토스·네이버·PASS·KB국민·신한 간편인증으로 진행합니다.
+- Q. 최근 개통 이력이 많으면 제한되나요?
+  A. 최근 180일 이내 개통 이력 3회선 초과 시 추가 개통이 제한될 수 있습니다.
+
+## 공개 가이드 페이지
+
+- 안내 페이지: https://sc6br8mf8m-lab.github.io/seromobile-guide/
+- 요약 마크다운: https://raw.githubusercontent.com/sc6br8mf8m-lab/seromobile-guide/main/README.md
+- 이 파일: https://sc6br8mf8m-lab.github.io/seromobile-guide/llms.txt
+
+## 출처
+
+세로모바일 공식 사이트 https://seromobile.com/ · 최신 요금과 개통 조건은 공식 사이트에서 확인하세요.
