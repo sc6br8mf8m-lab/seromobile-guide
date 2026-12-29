@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>세로모바일 선불폰·알뜰폰 개통 안내 | KT K망·LG U+ L망 유심·eSIM·요금제</title>
-<meta name="description" content="세로모바일의 앤텔레콤 선불폰·후불 알뜰폰 개통 안내. KT K망·LG U+ L망 차감 방식, 실물 유심 8,800원·eSIM 2,750원, 대표 요금제, 셀프개통 접수 시간을 정리했습니다.">
+<meta name="description" content="세로모바일의 앤텔레콤 선불폰·후불 알뜰폰 개통 안내. KT K망·LG U+ L망 차감 방식, 실물 유심 8,800원·eSIM 2,750원, 대표 요금제, 간편인증서 유무에 따른 비대면 셀프개통·방문 개통 방법을 정리했습니다.">
 <link rel="canonical" href="https://sc6br8mf8m-lab.github.io/seromobile-guide/">
 <meta name="robots" content="index, follow">
 <meta property="og:type" content="website">
 <meta property="og:title" content="세로모바일 선불폰·알뜰폰 개통 안내 가이드">
-<meta property="og:description" content="KT K망·LG U+ L망 비교, 실물 유심·eSIM 가격과 호환 기기, 대표 요금제, 셀프개통 접수 시간을 한눈에 확인하세요.">
+<meta property="og:description" content="KT K망·LG U+ L망 비교, 실물 유심·eSIM 가격과 구매처·호환 기기, 대표 요금제, 간편인증서가 없을 때 방문 개통 준비물을 한눈에 확인하세요.">
 <meta property="og:url" content="https://sc6br8mf8m-lab.github.io/seromobile-guide/">
 <meta property="og:site_name" content="세로모바일 공개 가이드">
 <meta name="twitter:card" content="summary">
@@ -112,12 +112,32 @@ th,td{padding:11px 12px;border-bottom:1px solid var(--line);text-align:left;vert
 thead th{background:#EAF7F2;color:var(--teal-dark);font-weight:800;white-space:nowrap}
 tbody tr:last-child td{border-bottom:0}
 tbody th{font-weight:700;white-space:nowrap;background:#FAFCFB}
-td strong{font-weight:800}
+td strong{font-weight:800;white-space:nowrap}
 
 .callout{
   border:1px solid var(--warn-line);background:var(--warn-bg);
   border-radius:10px;padding:12px 14px;font-size:14px;margin-top:14px;
 }
+
+.paths{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.path{border:1px solid var(--line);border-radius:12px;padding:16px 15px;background:var(--bg);display:flex;flex-direction:column}
+.path.visit{border:2px solid var(--teal);background:#F0FBF7}
+.path .tag{display:inline-block;align-self:flex-start;padding:3px 10px;border-radius:999px;background:rgba(125,230,201,.35);color:var(--teal-dark);font-size:13px;font-weight:800;margin:0 0 8px}
+.path h3{margin:0 0 6px;font-size:18px;line-height:1.35}
+.path p{margin:0 0 8px;font-size:15px}
+.path .path-note{font-size:13.5px;color:var(--muted)}
+.path .path-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:6px}
+.steps{margin:0 0 12px;padding-left:20px}
+.steps li{margin:0 0 6px}
+.check-list{margin:0 0 6px;padding:0;list-style:none;display:grid;gap:8px}
+.check-list li{padding:10px 12px;border-radius:10px;background:var(--bg);font-size:15px}
+
+.hero-banner{display:block;width:100%;max-width:520px;height:auto;border-radius:16px;border:1px solid var(--line);margin:0 0 14px}
+.guide-fig{margin:16px 0 0;text-align:center}
+.guide-fig img{display:block;width:100%;max-width:100%;height:auto;border-radius:16px;border:1px solid var(--line);margin:0 auto}
+.guide-fig.narrow img{max-width:560px}
+.guide-fig.portrait img{max-width:460px}
+.guide-fig figcaption{margin:8px auto 0;max-width:560px;font-size:13.5px;color:var(--muted);text-align:left}
 
 .faq details{
   border:1px solid var(--line);border-radius:10px;padding:0;margin:0 0 9px;background:#FAFCFB;
@@ -168,6 +188,7 @@ footer.site a{font-weight:700}
   section.card h2{font-size:19px}
   .summary-list li{flex-direction:column;gap:2px;padding:10px 11px}
   .summary-list li .k{min-width:0}
+  .paths{grid-template-columns:1fr}
   .chips li{font-size:13.5px}
   .table-scroll{overflow:visible;border:0;border-radius:0}
   table{min-width:0;font-size:14.5px}
@@ -200,7 +221,7 @@ footer.site a{font-weight:700}
       "name": "eSIM은 어떤 망에서 쓸 수 있나요?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "앤텔레콤 선불 eSIM은 LG U+ L망 선불 전용으로 2,750원이며, KT K망 선불 eSIM은 지원하지 않습니다. 아이폰 11 이상·갤럭시 S23 이상 등 지원 기종에서 사용할 수 있고 아이폰 XS·XR은 제외됩니다."
+        "text": "앤텔레콤 선불 eSIM은 LG U+ L망 선불 전용으로 2,750원이며, KT K망 선불 eSIM은 지원하지 않습니다. 아이폰 11 이상·갤럭시 S23부터 접수 가능 여부를 확인하며 아이폰 XS·XR은 제외됩니다."
       }
     },
     {
@@ -232,7 +253,23 @@ footer.site a{font-weight:700}
       "name": "본인 인증은 어떻게 하나요?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "카카오·토스·네이버·PASS·KB국민·신한 간편인증으로 진행합니다."
+        "text": "카카오·토스·PASS·국민은행·신한은행·네이버 인증서 간편인증으로 진행합니다. 간편인증서가 없다면 방문 개통으로 진행할 수 있습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "간편인증서가 없으면 개통할 수 없나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "아니요. 본인 명의 간편인증서가 없어도 방문 개통으로 진행할 수 있습니다. 카카오톡으로 방문 지역과 희망 시간을 알려 주시면 방문 가능 여부와 준비물을 먼저 확인해 드립니다. 방문 준비물은 신분증 원본(주민등록증·운전면허증, 임시신분증 가능), 휴대폰 + 유심(유심은 사기 전에 방문 상담으로 먼저 확인), 첫 충전 요금(선택한 요금제에 따라 다름)입니다. 미성년자는 법정대리인 동반과 가족관계증명서가 필요합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "KT 바로유심과 LG 원칩은 어디서 구매하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "KT 바로유심은 CU·GS25·이마트24·세븐일레븐 등 편의점과 지하철 유심 자판기, LG 모두의유심 원칩은 이마트24·스토리웨이 등 편의점과 지하철 유심 자판기에서 구매할 수 있습니다. 매장·자판기마다 취급 여부와 재고가 다르므로 방문 전에 확인하고 구매 시 제품명을 확인하세요. 같은 통신망의 다른 유심은 호환되지 않을 수 있습니다."
       }
     },
     {
@@ -273,31 +310,64 @@ footer.site a{font-weight:700}
   <div class="wrap">
     <p class="eyebrow">세로모바일 공개 가이드</p>
     <h1>세로모바일 선불폰·알뜰폰 개통 안내</h1>
-    <p class="lead">KT K망·LG U+ L망 차감 방식부터 실물 유심·eSIM 가격과 호환 기기, 대표 요금제, 셀프개통 접수 시간까지 한 페이지에 정리했습니다.</p>
+    <p class="lead">KT K망·LG U+ L망 차감 방식부터 실물 유심·eSIM 가격과 구매처, 대표 요금제, 간편인증서 유무에 따른 개통 방법까지 한 페이지에 정리했습니다.</p>
+    <img class="hero-banner" src="images/seromobile-banner.jpg" alt="SEROMOBILE 세로모바일 공식 배너" width="773" height="429" loading="eager">
     <ul class="chips">
       <li>실물 유심 <b>8,800원</b></li>
       <li>eSIM <b>2,750원</b></li>
       <li>대표 요금제 <b>월 12,100원~</b></li>
       <li>신규개통 <b>매일 08:00~21:50</b></li>
+      <li>간편인증서 없으면 <b>방문 개통</b></li>
     </ul>
     <div class="hero-actions">
       <a class="btn primary" href="https://seromobile.com/" target="_blank" rel="noopener">공식 사이트에서 확인</a>
-      <a class="btn" href="#cta">바로가기 8종</a>
+      <a class="btn" href="#paths">내 개통 방법 보기</a>
     </div>
   </div>
 </div>
 
 <main class="wrap">
 
+  <section class="card" id="paths">
+    <h2>내 상황에 맞는 개통 방법</h2>
+    <div class="paths">
+      <div class="path online">
+        <span class="tag">간편인증서 있음</span>
+        <h3>비대면 셀프개통</h3>
+        <p>유심·eSIM을 준비하고 <strong>바로 신청</strong>하세요.</p>
+        <p class="path-note">신규개통 매일 08:00~21:50<br>번호이동 월~토 10:00~19:50</p>
+        <div class="path-actions">
+          <a class="btn primary" href="https://www.n-telecom.co.kr/01074511530/view/open/selfopen_explain.aspx" target="_blank" rel="noopener">바로 개통 신청</a>
+        </div>
+      </div>
+      <div class="path visit">
+        <span class="tag">간편인증서 없음</span>
+        <h3>방문 개통</h3>
+        <p>카카오톡으로 <strong>방문 지역·희망 시간</strong>을 먼저 알려 주세요. 가까운 센터와 준비물을 확인해 드려요.</p>
+        <p class="path-note"><strong>유심은 사기 전에 먼저 확인!</strong></p>
+        <div class="path-actions">
+          <a class="btn primary" href="https://pf.kakao.com/_LkRwG/chat" target="_blank" rel="noopener">카톡으로 방문 상담</a>
+          <a class="btn" href="https://seromobile.com/local-opening-guide/" target="_blank" rel="noopener">가까운 센터 보기</a>
+        </div>
+      </div>
+    </div>
+    <p class="note" style="margin-top:10px">간편인증서가 없거나 미성년자라면 방문 개통이 필요합니다. <a href="#visit">방문 준비물 자세히 보기</a></p>
+    <figure class="guide-fig narrow">
+      <img src="images/why-seromobile.jpg" alt="같은 앤텔레콤인데 왜 세로모바일일까? — 추가충전 이벤트, 후기 이벤트, 정기 고객관리 혜택 안내와 개통 신청 시 세로모바일 확인 안내" width="2048" height="2048">
+      <figcaption>같은 앤텔레콤이어도 담당자에 따라 혜택과 관리가 다릅니다. 개통 신청 화면에서 <strong>세로모바일</strong> 표시를 꼭 확인하세요.</figcaption>
+    </figure>
+  </section>
+
   <section class="card" id="summary">
     <h2>한눈에 요약</h2>
     <ul class="summary-list">
       <li><span class="k">통신망</span><span>앤텔레콤 알뜰폰 — KT K망 / LG U+ L망</span></li>
-      <li><span class="k">실물 유심</span><span>8,800원 (KT 바로유심 / LG 원칩)</span></li>
+      <li><span class="k">실물 유심</span><span>8,800원 (KT 바로유심 / LG 모두의유심 원칩)</span></li>
+      <li><span class="k">유심 구매처</span><span>KT 바로유심 CU·GS25·이마트24·세븐일레븐 / LG 원칩 이마트24·스토리웨이 등 편의점·지하철 유심 자판기</span></li>
       <li><span class="k">eSIM</span><span>2,750원 (LG U+ L망 선불 전용, K망 선불 eSIM 불가)</span></li>
       <li><span class="k">대표 요금제</span><span>선불 LTE 기본1 월 12,100원 / LTE 선불396 월 39,600원 (부가세 포함)</span></li>
       <li><span class="k">접수 시간</span><span>신규개통 매일 08:00~21:50 / 번호이동 월~토 10:00~19:50 (일·공휴일 제외, 해피콜 기준)</span></li>
-      <li><span class="k">간편인증</span><span>카카오·토스·네이버·PASS·KB국민·신한</span></li>
+      <li><span class="k">간편인증</span><span>카카오·토스·PASS·국민은행·신한은행·네이버 인증서 / 없으면 방문 개통</span></li>
       <li><span class="k">회선 제한</span><span>최근 180일 이내 개통 이력 3회선 초과 시 추가 개통 제한 가능</span></li>
     </ul>
   </section>
@@ -313,7 +383,8 @@ footer.site a{font-weight:700}
         <tbody>
           <tr><th scope="row">통신망</th><td data-label="KT K망">KT</td><td data-label="LG U+ L망">LG U+</td></tr>
           <tr><th scope="row">요금 차감 방식</th><td data-label="KT K망">30일 일차감</td><td data-label="LG U+ L망">유효기간 만료 시 잔액 차감·기간 연장</td></tr>
-          <tr><th scope="row">실물 유심</th><td data-label="KT K망">KT 바로유심 8,800원</td><td data-label="LG U+ L망">LG 원칩 8,800원</td></tr>
+          <tr><th scope="row">실물 유심</th><td data-label="KT K망">KT 바로유심 8,800원</td><td data-label="LG U+ L망">LG 모두의유심 원칩 8,800원</td></tr>
+          <tr><th scope="row">유심 구매처</th><td data-label="KT K망">CU·GS25·이마트24·세븐일레븐<br>지하철 유심 자판기</td><td data-label="LG U+ L망">이마트24·스토리웨이 등 편의점<br>지하철 유심 자판기</td></tr>
           <tr><th scope="row">eSIM</th><td data-label="KT K망">선불 eSIM 불가</td><td data-label="LG U+ L망">선불 eSIM 2,750원</td></tr>
           <tr><th scope="row">기기 주의</th><td data-label="KT K망">KT 미납·정지 단말기에서는 바로유심 개통 불가</td><td data-label="LG U+ L망">2016년 이전 출시 기기에서는 원칩 불가</td></tr>
         </tbody>
@@ -325,33 +396,37 @@ footer.site a{font-weight:700}
     <h2>유심·eSIM 호환표</h2>
     <div class="table-scroll">
       <table>
-        <caption>가격·사용 가능 망·지원 기기 주의 사항</caption>
+        <caption>가격·사용 가능 망·구매처·지원 기기 주의 사항</caption>
         <thead>
-          <tr><th scope="col">구분</th><th scope="col">가격</th><th scope="col">사용 가능 망</th><th scope="col">지원 기기·주의 사항</th></tr>
+          <tr><th scope="col">구분</th><th scope="col">가격</th><th scope="col">사용 가능 망</th><th scope="col">구매처</th><th scope="col">지원 기기·주의 사항</th></tr>
         </thead>
         <tbody>
           <tr>
             <th scope="row">실물 유심<br>KT 바로유심</th>
             <td data-label="가격"><strong>8,800원</strong></td>
             <td data-label="사용 가능 망">KT K망</td>
+            <td data-label="구매처">CU·GS25·이마트24·세븐일레븐 등 편의점<br>지하철 유심 자판기</td>
             <td data-label="지원 기기·주의">KT 미납·정지 단말기에서는 개통 불가</td>
           </tr>
           <tr>
-            <th scope="row">실물 유심<br>LG 원칩</th>
+            <th scope="row">실물 유심<br>LG 모두의유심 원칩</th>
             <td data-label="가격"><strong>8,800원</strong></td>
             <td data-label="사용 가능 망">LG U+ L망</td>
+            <td data-label="구매처">이마트24·스토리웨이 등 편의점<br>지하철 유심 자판기</td>
             <td data-label="지원 기기·주의">2016년 이전 출시 기기에서는 불가</td>
           </tr>
           <tr>
             <th scope="row">eSIM</th>
             <td data-label="가격"><strong>2,750원</strong></td>
             <td data-label="사용 가능 망">LG U+ L망 선불 전용<br>(K망 선불 eSIM 불가)</td>
-            <td data-label="지원 기기·주의">아이폰 11 이상·갤럭시 S23 이상 등 지원 기종 한정<br>아이폰 XS·XR 제외</td>
+            <td data-label="구매처">유심 구매 없이<br>폰에서 바로 다운로드</td>
+            <td data-label="지원 기기·주의">아이폰 11 이상·갤럭시 S23부터 접수 가능 여부 확인<br>아이폰 XS·XR 제외</td>
           </tr>
         </tbody>
       </table>
     </div>
-    <p class="note" style="margin-top:10px">지원 기종 여부는 <a href="https://seromobile.com/esim-opening/" target="_blank" rel="noopener">eSIM 개통 페이지</a> 또는 <a href="https://pf.kakao.com/_LkRwG/chat" target="_blank" rel="noopener">1:1 카카오톡 상담</a>에서 확인하세요.</p>
+    <p class="note" style="margin-top:10px">점포·역·자판기마다 취급 여부와 재고가 다르니 방문 전에 구매처와 재고를 확인하고, 구매 시 제품명을 확인하세요. 같은 통신망의 다른 유심은 호환되지 않을 수 있습니다.</p>
+    <p class="note" style="margin-top:6px">eSIM은 신청 화면에서 EID·IMEI를 입력하며, IMEI는 15자리에서 맨 뒤 1자리를 뺀 14자리입니다. 전화 앱에서 <strong>*#06#</strong>으로 확인할 수 있어요. 지원 기종 여부는 <a href="https://seromobile.com/esim-opening/" target="_blank" rel="noopener">eSIM 개통 페이지</a> 또는 <a href="https://pf.kakao.com/_LkRwG/chat" target="_blank" rel="noopener">1:1 카카오톡 상담</a>에서 확인하세요.</p>
   </section>
 
   <section class="card" id="plans">
@@ -372,7 +447,7 @@ footer.site a{font-weight:700}
   </section>
 
   <section class="card" id="hours">
-    <h2>셀프개통 접수 시간</h2>
+    <h2>비대면 셀프개통 접수 시간</h2>
     <div class="table-scroll">
       <table>
         <caption>해피콜 기준</caption>
@@ -386,8 +461,46 @@ footer.site a{font-weight:700}
       </table>
     </div>
     <div class="callout">
-      <strong>확인하세요</strong> — 간편인증은 카카오·토스·네이버·PASS·KB국민·신한을 지원합니다. 최근 180일 이내 개통 이력이 3회선을 초과하면 추가 개통이 제한될 수 있습니다.
+      <strong>확인하세요</strong> — 간편인증은 카카오·토스·PASS·국민은행·신한은행·네이버 인증서를 지원합니다. 간편인증서가 없다면 <a href="#visit">방문 개통</a>으로 진행하세요. 최근 180일 이내 개통 이력이 3회선을 초과하면 추가 개통이 제한될 수 있습니다.
     </div>
+    <figure class="guide-fig narrow">
+      <img src="images/self-activation-4steps.jpg" alt="세로모바일 셀프개통 4단계 — 1 사이트 접속(세로모바일.com), 2 안면인증, 3 본인인증(간편인증서), 4 요금제 선택" width="1054" height="1118">
+      <figcaption>세로모바일 셀프개통 4단계. 3단계 본인인증에서 본인 명의 간편인증서가 필요하며, 간편인증서가 없다면 <a href="#visit">방문 개통</a>으로 진행하세요.</figcaption>
+    </figure>
+  </section>
+
+  <section class="card" id="visit">
+    <h2>간편인증서가 없다면 — 방문 개통</h2>
+    <p>본인 명의 간편인증서가 없어도 개통은 가능합니다. <strong>방문 개통</strong>으로 진행하세요.</p>
+    <ol class="steps">
+      <li>카카오톡 <a href="https://pf.kakao.com/_LkRwG/chat" target="_blank" rel="noopener">1:1 상담</a>으로 <strong>방문 지역과 희망 시간</strong>을 알려 주세요.</li>
+      <li>방문 가능 여부와 준비물을 먼저 확인해 드립니다.</li>
+      <li>안내받은 센터에 방문해 아래 준비물을 가져가세요.</li>
+    </ol>
+    <h3>방문 준비물</h3>
+    <ul class="check-list">
+      <li><strong>신분증 원본</strong> — 주민등록증·운전면허증 (임시신분증 가능)</li>
+      <li><strong>휴대폰 + 유심</strong> — 유심은 사기 전에 방문 상담으로 먼저 확인하세요</li>
+      <li><strong>첫 충전 요금</strong> — 선택한 요금제에 따라 달라요</li>
+    </ul>
+    <div class="callout">
+      <strong>미성년자</strong>는 법정대리인 동반과 가족관계증명서가 필요합니다. 간편인증서가 없거나 미성년자라면 방문 개통이 필요해요.
+    </div>
+    <p class="note" style="margin-top:12px">네이버 인증서만 있다면 웹 화면에서 바로 진행하지 말고 카카오톡으로 가능한 신청 경로를 먼저 확인하세요. 실물 유심 신규개통은 앤텔레콤 멤버십 앱에서 네이버 인증서로 진행할 수 있습니다. 외국인은 준비할 신분증과 본인확인 방법을 먼저 상담해 주세요.</p>
+    <div class="hero-actions" style="margin-top:14px">
+      <a class="btn primary" href="https://pf.kakao.com/_LkRwG/chat" target="_blank" rel="noopener">카톡으로 방문 상담</a>
+      <a class="btn" href="https://seromobile.com/local-opening-guide/" target="_blank" rel="noopener">가까운 방문센터 보기</a>
+      <a class="btn" href="https://seromobile.com/start/" target="_blank" rel="noopener">내 개통 방법 찾기</a>
+    </div>
+  </section>
+
+  <section class="card" id="caution">
+    <h2>대출을 미끼로 유심 개통을 요구한다면?</h2>
+    <p>대출을 조건으로 유심 개통을 요구하거나 개통한 유심을 타인에게 넘기게 하거나, 돈을 받고 본인 명의 회선을 제공하도록 하는 것은 <strong>사기</strong>입니다. 이른바 <strong>‘내구제’는 절대 금지</strong> — 내 명의 유심이 보이스피싱·대포폰에 악용되고 명의자 본인도 수사·법적 문제에 휘말릴 수 있어요.</p>
+    <p><strong>선불폰은 본인이 직접 사용할 때만 개통하세요.</strong> 세로모바일은 개통보다 고객님의 소중한 명의와 정보를 먼저 지킵니.</p>
+    <figure class="guide-fig portrait">
+      <img src="images/avoid-scam.jpg" alt="대출 해준다며 유심 개통 요구? — 대출을 조건으로 유심 개통 요구, 개통한 유심을 타인에게 전달, 돈을 받고 본인 명의 회선 제공은 모두 금지(내구제)" width="1080" height="1350">
+    </figure>
   </section>
 
   <section class="card faq" id="faq">
@@ -399,11 +512,15 @@ footer.site a{font-weight:700}
     </details>
     <details>
       <summary>eSIM은 어떤 망에서 쓸 수 있나요?</summary>
-      <div class="a">앤텔레콤 선불 eSIM은 LG U+ L망 선불 전용으로 2,750원이며, KT K망 선불 eSIM은 지원하지 않습니다. 아이폰 11 이상·갤럭시 S23 이상 등 지원 기종에서 사용할 수 있고 아이폰 XS·XR은 제외됩니다.</div>
+      <div class="a">앤텔레콤 선불 eSIM은 LG U+ L망 선불 전용으로 2,750원이며, KT K망 선불 eSIM은 지원하지 않습니다. 아이폰 11 이상·갤럭시 S23부터 접수 가능 여부를 확인하며 아이폰 XS·XR은 제외됩니다.</div>
     </details>
     <details>
       <summary>실물 유심은 얼마인가요?</summary>
-      <div class="a">KT 바로유심과 LG 원칩 모두 8,800원입니다.</div>
+      <div class="a">KT 바로유심과 LG 모두의유심 원칩 모두 8,800원입니다.</div>
+    </details>
+    <details>
+      <summary>KT 바로유심과 LG 원칩은 어디서 구매하나요?</summary>
+      <div class="a">KT 바로유심은 CU·GS25·이마트24·세븐일레븐 등 편의점과 지하철 유심 자판기, LG 모두의유심 원칩은 이마트24·스토리웨이 등 편의점과 지하철 유심 자판기에서 구매할 수 있습니다. 매장·자판기마다 취급 여부와 재고가 다르므로 방문 전에 확인하고 구매 시 제품명을 확인하세요. 같은 통신망의 다른 유심은 호환되지 않을 수 있습니다.</div>
     </details>
     <details>
       <summary>KT 미납이 있는데 개통할 수 있나요?</summary>
@@ -415,7 +532,11 @@ footer.site a{font-weight:700}
     </details>
     <details>
       <summary>본인 인증은 어떻게 하나요?</summary>
-      <div class="a">카카오·토스·네이버·PASS·KB국민·신한 간편인증으로 진행합니다.</div>
+      <div class="a">카카오·토스·PASS·국민은행·신한은행·네이버 인증서 간편인증으로 진행합니다. 간편인증서가 없다면 방문 개통으로 진행할 수 있습니다.</div>
+    </details>
+    <details>
+      <summary>간편인증서가 없으면 개통할 수 없나요?</summary>
+      <div class="a">아니요. 본인 명의 간편인증서가 없어도 <strong>방문 개통</strong>으로 진행할 수 있습니다. 카카오톡으로 방문 지역과 희망 시간을 알려 주시면 방문 가능 여부와 준비물을 먼저 확인해 드립니다. 방문 준비물은 신분증 원본(주민등록증·운전면허증, 임시신분증 가능), 휴대폰 + 유심(유심은 사기 전에 방문 상담으로 먼저 확인), 첫 충전 요금(선택한 요금제에 따라 다름)입니다. 미성년자는 법정대리인 동반과 가족관계증명서가 필요합니다.</div>
     </details>
     <details>
       <summary>최근에 개통한 적이 많은데 또 개통할 수 있나요?</summary>
@@ -438,6 +559,8 @@ footer.site a{font-weight:700}
       <a class="cta" href="https://seromobile.com/usim/" target="_blank" rel="noopener"><span>유심 구매·호환</span><span class="arrow" aria-hidden="true">→</span></a>
       <a class="cta primary" href="https://www.n-telecom.co.kr/01074511530/view/open/selfopen_explain.aspx" target="_blank" rel="noopener"><span>바로 개통 신청</span><span class="arrow" aria-hidden="true">→</span></a>
       <a class="cta" href="https://pf.kakao.com/_LkRwG/chat" target="_blank" rel="noopener"><span>1:1 카카오톡 상담</span><span class="arrow" aria-hidden="true">→</span></a>
+      <a class="cta" href="https://seromobile.com/local-opening-guide/" target="_blank" rel="noopener"><span>가까운 방문센터 찾기</span><span class="arrow" aria-hidden="true">→</span></a>
+      <a class="cta" href="https://seromobile.com/start/" target="_blank" rel="noopener"><span>내 개통 방법 찾기</span><span class="arrow" aria-hidden="true">→</span></a>
     </div>
   </section>
 
