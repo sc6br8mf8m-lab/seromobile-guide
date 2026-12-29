@@ -83,18 +83,25 @@
 
 세로모바일에서 **일반유심**으로 비대면 셀프개통할 때 보게 되는 실제 화면입니다. **eSIM은 일반유심과 중간 개통 단계가 다릅니다** — eSIM 전용 11단계는 아래 [eSIM 개통 방법](#esim-개통-방법-0105-공통--0611-esim-전용) 섹션에 따로 정리했습니다.
 
-| Step | 화면 | 내용 |
-| --- | --- | --- |
-| 01 | ![Step 01 주소창에 세로모바일.com 검색·접속](./images/step-01.jpg) | 주소창에 세로모바일.com 검색·접속 |
-| 02 | ![Step 02 KT 또는 LG 통신망 선택](./images/step-02.jpg) | KT 또는 LG 통신망 선택 |
-| 03 | ![Step 03 안면인증 진행](./images/step-03.jpg) | 안면인증 진행 (가입유형·고객유형 선택) |
-| 04 | ![Step 04 본인인증 — 인증수단 선택](./images/step-04.jpg) | 본인인증 — 인증수단 중 하나 선택 |
-| 05 | ![Step 05 가입유형 선택](./images/step-05.jpg) | 가입유형 선택 (신규·번호이동 / 선불·후불) |
-| 06 | ![Step 06 유심번호 입력](./images/step-06.jpg) | 유심번호 입력 (유심 보유, F 제외 19자리) |
-| 07 | ![Step 07 요금제 선택](./images/step-07.jpg) | 요금제 선택 (예: LTE 선불396 월 39,600원) |
-| 08 | ![Step 08 사전체크](./images/step-08.jpg) | 사전체크 — 필수 개인정보 입력 |
-| 09 | ![Step 09 번호예약(채번)](./images/step-09.jpg) | 번호예약(채번) — 뒷번호 4자리 조회 후 선택 |
-| 10 | ![Step 10 요금 충전 요청](./images/step-10.jpg) | 요금 충전 요청 (세로모바일 카카오 채널) |
+![Step 01 주소창에 세로모바일.com을 검색하여 접속하기](./images/step-01.jpg)
+
+![Step 02 KT 또는 LG 통신망 선택](./images/step-02.jpg)
+
+![Step 03 안면인증 진행하기](./images/step-03.jpg)
+
+![Step 04 본인인증 진행 — 인증수단 중 하나 선택](./images/step-04.jpg)
+
+![Step 05 가입유형 선택하기](./images/step-05.jpg)
+
+![Step 06 유심번호 입력하기](./images/step-06.jpg)
+
+![Step 07 요금제 선택하기](./images/step-07.jpg)
+
+![Step 08 사전체크를 통해 필수 개인정보 입력하기](./images/step-08.jpg)
+
+![Step 09 번호예약(채번)](./images/step-09.jpg)
+
+![Step 10 요금 충전 요청](./images/step-10.jpg)
 
 화면은 일반유심 기준 예시이며, 요금제·번호 등 선택 내용에 따라 달라질 수 있습니다.
 
@@ -110,26 +117,23 @@
 
 ### Step 01~05 — 일반유심과 동일 (공통 단계)
 
-| Step | 화면 | 내용 |
-| --- | --- | --- |
-| 01 | ![Step 01 주소창에 세로모바일.com 검색·접속](./images/step-01.jpg) | 주소창에 세로모바일.com 검색·접속 |
-| 02 | ![Step 02 KT 또는 LG 통신망 선택](./images/step-02.jpg) | KT 또는 LG 통신망 선택 (eSIM은 LG U+ L망 선불 전용) |
-| 03 | ![Step 03 안면인증 진행](./images/step-03.jpg) | 안면인증 진행 (가입유형·고객유형 선택) |
-| 04 | ![Step 04 본인인증](./images/step-04.jpg) | 본인인증 — 인증수단 중 하나 선택 |
-| 05 | ![Step 05 가입유형 선택](./images/step-05.jpg) | 가입유형 선택 (신규·번호이동 / 선불·후불) |
+위 [일반유심 10단계](#일반유심-비대면-셀프개통-10단계-실제-화면)의 Step 01~05와 똑같이 진행됩니다. (주소창에 세로모바일.com 접속 → LG 통신망 선택 → 안면인증 → 본인인증 → 가입유형 선택)
 
 ### Step 06~11 — eSIM 전용 화면
 
-| Step | 화면 | 내용 |
-| --- | --- | --- |
-| 06 | ![eSIM Step 06 유심보유 - ESIM 선택](./images/esim-06.jpg) | 유심보유 - ESIM 선택 (발급 비용 2,750원) |
-| 07 | ![eSIM Step 07 ESIM 단말정보 입력](./images/esim-07.jpg) | ESIM 단말정보 입력 |
-| 08 | ![eSIM Step 08 요금제 선택](./images/esim-08.jpg) | 요금제 선택 (요금제 변경은 개통 한 달 후 가능) |
-| 09 | ![eSIM Step 09 사전체크](./images/esim-09.jpg) | 사전체크 — 필수 개인정보 입력 |
-| 10 | ![eSIM Step 10 번호예약(채번)](./images/esim-10.jpg) | 번호예약(채번) — 뒷번호 4자리 조회 후 선택 |
-| 11 | ![eSIM Step 11 요금 충전 요청](./images/esim-11.jpg) | 요금 충전 요청 (세로모바일 카카오 채널) |
+![eSIM Step 06 유심보유 - ESIM 선택, 발급 비용 2,750원](./images/esim-06.jpg)
 
-**확인하세요 (Step 07)** — 현재 접수 화면에서는 단말모델명 대신 `*#06#`으로 확인한 **EID·IMEI(15자리에서 맨 뒤 1자리 뺀 14자리)**를 등록하는 기준으로 안내됩니다. 자세한 내용은 [eSIM 개통 페이지](https://seromobile.com/esim-opening/)에서 확인하세요.
+![eSIM Step 07 ESIM 단말정보 입력](./images/esim-07.jpg)
+
+**Step 07 참고** — 최신 접수 화면 기준, 단말모델명 대신 `*#06#`으로 확인한 **EID·IMEI(15자리에서 맨 뒤 1자리 뺀 14자리)**를 등록하는 기준으로 안내됩니다.
+
+![eSIM Step 08 요금제 선택하기](./images/esim-08.jpg)
+
+![eSIM Step 09 사전체크를 통해 필수 개인정보 입력](./images/esim-09.jpg)
+
+![eSIM Step 10 번호예약(채번)](./images/esim-10.jpg)
+
+![eSIM Step 11 요금 충전 요청](./images/esim-11.jpg)
 
 **아이폰 XS·XR은 접수 제외**이며, 갤럭시 S23+ 등 지원 기종 여부는 확인이 필요합니다. **KT K망 선불 eSIM은 불가**하고 LG U+ L망 선불 전용(2,750원)입니다. 지원 기종과 최신 접수 기준은 [eSIM 개통 페이지](https://seromobile.com/esim-opening/) 또는 [1:1 카카오톡 상담](https://pf.kakao.com/_LkRwG/chat)에서 확인하세요.
 

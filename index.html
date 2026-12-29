@@ -152,15 +152,9 @@ td strong{font-weight:800;white-space:nowrap}
 
 .step-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:0 0 6px}
 .step-card{margin:0;border:1px solid var(--line);border-radius:12px;background:#FAFCFB;overflow:hidden;display:flex;flex-direction:column}
-.step-card a{display:block;text-decoration:none;color:inherit}
+.step-card a{display:block;text-decoration:none;color:inherit;line-height:0}
 .step-card img{display:block;width:100%;height:auto;background:#fff}
-.step-card figcaption{padding:10px 12px 12px;font-size:14px;line-height:1.5}
-.step-card figcaption b{display:block;color:var(--teal-dark);font-size:13px;font-weight:800;letter-spacing:.2px;margin-bottom:2px}
-.step-card figcaption span{display:block;font-weight:700}
 .step-note{grid-column:1 / -1;border:1px solid var(--warn-line);background:var(--warn-bg);border-radius:10px;padding:11px 13px;font-size:13.5px;line-height:1.6}
-.common-steps{margin:0 0 14px;padding:0;list-style:none;display:grid;gap:7px}
-.common-steps li{padding:9px 12px;border-radius:10px;background:var(--bg);font-size:14.5px}
-.common-steps li b{color:var(--teal-dark);font-size:13px;margin-right:6px}
 
 .faq details{
   border:1px solid var(--line);border-radius:10px;padding:0;margin:0 0 9px;background:#FAFCFB;
@@ -221,8 +215,6 @@ footer.site a{font-weight:700}
   .paths{grid-template-columns:1fr}
   .chips li{font-size:13.5px}
   .step-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-  .step-card figcaption{padding:8px 9px 10px;font-size:12.5px}
-  .step-card figcaption b{font-size:12px}
   .table-scroll{overflow:visible;border:0;border-radius:0}
   table{min-width:0;font-size:14.5px}
   caption{display:block;width:100%;padding:0 2px 8px;text-align:left}
@@ -528,62 +520,52 @@ footer.site a{font-weight:700}
     <div class="step-grid">
       <figure class="step-card" id="g-step-01">
         <a href="images/step-01.jpg" target="_blank" rel="noopener">
-          <img src="images/step-01.jpg" alt="Step 01 주소창에 세로모바일.com을 검색하여 접속하기 — N텔레콤 모바일 첫 화면" width="941" height="1672" loading="lazy">
-          <figcaption><b>Step 01</b><span>주소창에 세로모바일.com 검색·접속</span></figcaption>
+          <img src="images/step-01.jpg" alt="Step 01 주소창에 세로모바일.com을 검색하여 접속하기 실제 화면" width="941" height="1672" loading="lazy">
         </a>
       </figure>
       <figure class="step-card" id="g-step-02">
         <a href="images/step-02.jpg" target="_blank" rel="noopener">
-          <img src="images/step-02.jpg" alt="Step 02 KT 또는 LG 통신망 선택 — KT 개통하기, LG 개통하기 버튼 화면" width="941" height="1672" loading="lazy">
-          <figcaption><b>Step 02</b><span>KT 또는 LG 통신망 선택</span></figcaption>
+          <img src="images/step-02.jpg" alt="Step 02 KT 또는 LG 통신망 선택 실제 화면" width="941" height="1672" loading="lazy">
         </a>
       </figure>
       <figure class="step-card" id="g-step-03">
         <a href="images/step-03.jpg" target="_blank" rel="noopener">
-          <img src="images/step-03.jpg" alt="Step 03 안면인증 진행하기 — 가입유형과 고객유형을 고르는 안면인증 첫 화면" width="941" height="1672" loading="lazy">
-          <figcaption><b>Step 03</b><span>안면인증 진행 (가입유형·고객유형 선택)</span></figcaption>
+          <img src="images/step-03.jpg" alt="Step 03 안면인증 진행하기 실제 화면" width="941" height="1672" loading="lazy">
         </a>
       </figure>
       <figure class="step-card" id="g-step-04">
         <a href="images/step-04.jpg" target="_blank" rel="noopener">
-          <img src="images/step-04.jpg" alt="Step 04 본인인증 진행 — 카카오 등 인증수단 중 하나를 선택하는 화면" width="941" height="1672" loading="lazy">
-          <figcaption><b>Step 04</b><span>본인인증 — 인증수단 중 하나 선택</span></figcaption>
+          <img src="images/step-04.jpg" alt="Step 04 본인인증 진행 — 인증수단 중 하나 선택 실제 화면" width="941" height="1672" loading="lazy">
         </a>
       </figure>
       <figure class="step-card" id="g-step-05">
         <a href="images/step-05.jpg" target="_blank" rel="noopener">
-          <img src="images/step-05.jpg" alt="Step 05 가입유형 선택하기 — 신규·번호이동, 선불·후불을 고르는 화면" width="941" height="1672" loading="lazy">
-          <figcaption><b>Step 05</b><span>가입유형 선택 (신규·번호이동 / 선불·후불)</span></figcaption>
+          <img src="images/step-05.jpg" alt="Step 05 가입유형 선택하기 신규·번호이동, 선불·후불 실제 화면" width="941" height="1672" loading="lazy">
         </a>
       </figure>
       <figure class="step-card" id="g-step-06">
         <a href="images/step-06.jpg" target="_blank" rel="noopener">
-          <img src="images/step-06.jpg" alt="Step 06 유심번호 입력하기 — 유심 보유 선택 후 F를 제외한 유심번호 19자리를 입력하는 화면" width="941" height="1672" loading="lazy">
-          <figcaption><b>Step 06</b><span>유심번호 입력 (유심 보유 · F 제외 19자리)</span></figcaption>
+          <img src="images/step-06.jpg" alt="Step 06 유심번호 입력하기 — 유심 보유, F 제외 19자리 실제 화면" width="941" height="1672" loading="lazy">
         </a>
       </figure>
       <figure class="step-card" id="g-step-07">
         <a href="images/step-07.jpg" target="_blank" rel="noopener">
-          <img src="images/step-07.jpg" alt="Step 07 요금제 선택하기 — KT 선불 LTE 선불396 10.3GB 월 39,600원 요금제 카드 화면" width="941" height="1672" loading="lazy">
-          <figcaption><b>Step 07</b><span>요금제 선택 (예: LTE 선불396 월 39,600원)</span></figcaption>
+          <img src="images/step-07.jpg" alt="Step 07 요금제 선택하기 — KT 선불 LTE 선불396 월 39,600원 실제 화면" width="941" height="1672" loading="lazy">
         </a>
       </figure>
       <figure class="step-card" id="g-step-08">
         <a href="images/step-08.jpg" target="_blank" rel="noopener">
-          <img src="images/step-08.jpg" alt="Step 08 사전체크 — 이름, 고객식별번호 등 필수 개인정보를 입력하는 화면" width="941" height="1672" loading="lazy">
-          <figcaption><b>Step 08</b><span>사전체크 — 필수 개인정보 입력</span></figcaption>
+          <img src="images/step-08.jpg" alt="Step 08 사전체크를 통해 필수 개인정보 입력하기 실제 화면" width="941" height="1672" loading="lazy">
         </a>
       </figure>
       <figure class="step-card" id="g-step-09">
         <a href="images/step-09.jpg" target="_blank" rel="noopener">
-          <img src="images/step-09.jpg" alt="Step 09 번호예약(채번) — 사용할 번호 뒷자리 4자리를 조회해 원하는 번호를 선택하는 화면" width="941" height="1672" loading="lazy">
-          <figcaption><b>Step 09</b><span>번호예약(채번) — 뒷번호 4자리 조회 후 선택</span></figcaption>
+          <img src="images/step-09.jpg" alt="Step 09 번호예약(채번) — 뒷번호 4자리 조회 후 원하는 번호 선택 실제 화면" width="941" height="1672" loading="lazy">
         </a>
       </figure>
       <figure class="step-card" id="g-step-10">
         <a href="images/step-10.jpg" target="_blank" rel="noopener">
-          <img src="images/step-10.jpg" alt="Step 10 요금 충전 요청 — 세로모바일 카카오톡 채널로 요금 충전을 요청하는 화면" width="941" height="1672" loading="lazy">
-          <figcaption><b>Step 10</b><span>요금 충전 요청 (세로모바일 카카오 채널)</span></figcaption>
+          <img src="images/step-10.jpg" alt="Step 10 요금 충전 요청 — 세로모바일 카카오 채널 요금 충전 요청 실제 화면" width="941" height="1672" loading="lazy">
         </a>
       </figure>
     </div>
@@ -607,53 +589,41 @@ footer.site a{font-weight:700}
     </div>
 
     <h3>Step 01~05 — 일반유심과 동일 (공통 단계)</h3>
-    <ul class="common-steps">
-      <li><b>Step 01</b><a href="#g-step-01">주소창에 세로모바일.com 검색·접속</a></li>
-      <li><b>Step 02</b><a href="#g-step-02">KT 또는 LG 통신망 선택</a> (eSIM은 LG U+ L망 선불 전용)</li>
-      <li><b>Step 03</b><a href="#g-step-03">안면인증 진행</a> (가입유형·고객유형 선택)</li>
-      <li><b>Step 04</b><a href="#g-step-04">본인인증</a> — 인증수단 중 하나 선택</li>
-      <li><b>Step 05</b><a href="#g-step-05">가입유형 선택</a> (신규·번호이동 / 선불·후불)</li>
-    </ul>
+    <p><a href="#steps">위 일반유심 10단계</a>의 Step 01~05와 똑같이 진행됩니다. (주소창에 세로모바일.com 접속 → LG 통신망 선택 → 안면인증 → 본인인증 → 가입유형 선택)</p>
 
     <h3>Step 06~11 — eSIM 전용 화면</h3>
     <div class="step-grid">
       <figure class="step-card">
         <a href="images/esim-06.jpg" target="_blank" rel="noopener">
-          <img src="images/esim-06.jpg" alt="eSIM Step 06 유심보유 - ESIM 선택 — 유심유형에서 ESIM을 고르면 발급 비용 2,750원 안내가 표시되는 화면" width="941" height="1672" loading="lazy">
-          <figcaption><b>Step 06</b><span>유심보유 - ESIM 선택 (발급 비용 2,750원)</span></figcaption>
+          <img src="images/esim-06.jpg" alt="eSIM Step 06 유심보유 - ESIM 선택, 발급 비용 2,750원 실제 화면" width="941" height="1672" loading="lazy">
         </a>
       </figure>
       <figure class="step-card">
         <a href="images/esim-07.jpg" target="_blank" rel="noopener">
-          <img src="images/esim-07.jpg" alt="eSIM Step 07 ESIM 단말정보 입력 — 아이폰·삼성 갤럭시에서 단말모델명과 일련번호를 확인하는 방법이 안내된 화면" width="941" height="1672" loading="lazy">
-          <figcaption><b>Step 07</b><span>ESIM 단말정보 입력</span></figcaption>
+          <img src="images/esim-07.jpg" alt="eSIM Step 07 ESIM 단말정보 입력 실제 화면" width="941" height="1672" loading="lazy">
         </a>
       </figure>
       <div class="step-note">
-        <strong>확인하세요 (Step 07)</strong> — 현재 접수 화면에서는 단말모델명 대신 <strong>*#06#</strong>으로 확인한 <strong>EID·IMEI(15자리에서 맨 뒤 1자리 뺀 14자리)</strong>를 등록하는 기준으로 안내됩니다. 자세한 내용은 <a href="https://seromobile.com/esim-opening/" target="_blank" rel="noopener">eSIM 개통 페이지</a>에서 확인하세요.
+        <strong>Step 07 참고</strong> — 최신 접수 화면 기준, 단말모델명 대신 <strong>*#06#</strong>으로 확인한 <strong>EID·IMEI(15자리에서 맨 뒤 1자리 뺀 14자리)</strong>를 등록하는 기준으로 안내됩니다.
       </div>
       <figure class="step-card">
         <a href="images/esim-08.jpg" target="_blank" rel="noopener">
-          <img src="images/esim-08.jpg" alt="eSIM Step 08 요금제 선택하기 — 선불 요금제 카드(예: LTE 선불396 10.3GB 월 39,600원)가 보이는 화면" width="1024" height="1536" loading="lazy">
-          <figcaption><b>Step 08</b><span>요금제 선택 (요금제 변경은 개통 한 달 후 가능)</span></figcaption>
+          <img src="images/esim-08.jpg" alt="eSIM Step 08 요금제 선택하기 실제 화면" width="1024" height="1536" loading="lazy">
         </a>
       </figure>
       <figure class="step-card">
         <a href="images/esim-09.jpg" target="_blank" rel="noopener">
-          <img src="images/esim-09.jpg" alt="eSIM Step 09 사전체크 — 이름, 고객식별번호 등 필수 개인정보를 입력하는 화면" width="1024" height="1536" loading="lazy">
-          <figcaption><b>Step 09</b><span>사전체크 — 필수 개인정보 입력</span></figcaption>
+          <img src="images/esim-09.jpg" alt="eSIM Step 09 사전체크를 통해 필수 개인정보 입력 실제 화면" width="1024" height="1536" loading="lazy">
         </a>
       </figure>
       <figure class="step-card">
         <a href="images/esim-10.jpg" target="_blank" rel="noopener">
-          <img src="images/esim-10.jpg" alt="eSIM Step 10 번호예약(채번) — 사용할 번호 뒷자리 4자리를 조회해 원하는 번호를 선택하는 화면" width="1024" height="1536" loading="lazy">
-          <figcaption><b>Step 10</b><span>번호예약(채번) — 뒷번호 4자리 조회 후 선택</span></figcaption>
+          <img src="images/esim-10.jpg" alt="eSIM Step 10 번호예약(채번) 실제 화면" width="1024" height="1536" loading="lazy">
         </a>
       </figure>
       <figure class="step-card">
         <a href="images/esim-11.jpg" target="_blank" rel="noopener">
-          <img src="images/esim-11.jpg" alt="eSIM Step 11 요금 충전 요청 — 세로모바일 카카오톡 채널로 요금 충전을 요청하는 화면" width="1024" height="1536" loading="lazy">
-          <figcaption><b>Step 11</b><span>요금 충전 요청 (세로모바일 카카오 채널)</span></figcaption>
+          <img src="images/esim-11.jpg" alt="eSIM Step 11 요금 충전 요청 실제 화면" width="1024" height="1536" loading="lazy">
         </a>
       </figure>
     </div>
