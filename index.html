@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>세로모바일 선불폰·알뜰폰 개통 안내 | KT K망·LG U+ L망 유심·eSIM·요금제</title>
-<meta name="description" content="세로모바일의 앤텔레콤 선불폰·후불 알뜰폰 개통 안내. KT K망·LG U+ L망 차감 방식, 실물 유심 5,000원~8,800원(다이소 빨간유심 5,000원)·eSIM 2,750원, 대표 요금제, 간편인증서 유무에 따른 비대면 셀프개통 10단계·방문 개통 방법을 정리했습니다.">
+<meta name="description" content="세로모바일의 앤텔레콤 선불폰·후불 알뜰폰 개통 안내. KT K망·LG U+ L망 차감 방식, 실물 유심 5,000원~8,800원(다이소 빨간유심 5,000원)·eSIM 2,750원, 대표 요금제, 간편인증서 유무에 따른 비대면 셀프개통(일반유심 10단계·eSIM 11단계)·방문 개통 방법을 정리했습니다.">
 <link rel="canonical" href="https://sc6br8mf8m-lab.github.io/seromobile-guide/">
 <meta name="robots" content="index, follow">
 <meta property="og:type" content="website">
 <meta property="og:title" content="세로모바일 선불폰·알뜰폰 개통 안내 가이드">
-<meta property="og:description" content="KT K망·LG U+ L망 비교, 실물 유심 3종(8,800원·8,800원·5,000원)·eSIM 가격과 구매처·호환 기기, 대표 요금제, 비대면 셀프개통 10단계와 방문 개통 준비물을 한눈에 확인하세요.">
+<meta property="og:description" content="KT K망·LG U+ L망 비교, 실물 유심 3종(8,800원·8,800원·5,000원)·eSIM 가격과 구매처·호환 기기, 대표 요금제, 비대면 셀프개통(일반유심 10단계·eSIM 11단계)과 방문 개통 준비물을 한눈에 확인하세요.">
 <meta property="og:url" content="https://sc6br8mf8m-lab.github.io/seromobile-guide/">
 <meta property="og:site_name" content="세로모바일 공개 가이드">
 <meta name="twitter:card" content="summary">
@@ -95,7 +95,6 @@ main{padding:8px 0 34px}
 .sec h2{margin:0;font-size:22px;font-weight:800;line-height:1.32;letter-spacing:-.03em}
 .sec-lead{margin:-2px 0 13px;font-size:15px;color:var(--muted);line-height:1.6}
 .sec-lead b{color:var(--ink)}
-.esim-common{margin:-4px 0 12px;font-size:13px;color:var(--muted);line-height:1.6}
 .sec-foot{margin:12px 0 0;font-size:14px;color:var(--muted);line-height:1.6}
 .note{margin:12px 0 0;font-size:13.5px;color:var(--muted);line-height:1.65}
 .note b{color:var(--body)}
@@ -177,6 +176,8 @@ main{padding:8px 0 34px}
 .shot img{display:block;width:100%;height:auto;background:#fff}
 .shot:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
 .shot-note{grid-column:1 / -1;padding:11px 13px;border-radius:12px;background:var(--warn-bg);border:1px solid var(--warn-line);color:#5F4A00;font-size:13px;line-height:1.6}
+.shot-sep{grid-column:1 / -1;display:flex;align-items:center;gap:10px;margin:2px 0;font-size:12.5px;font-weight:800;color:var(--teal-dark);letter-spacing:-.01em;line-height:1.4}
+.shot-sep::before,.shot-sep::after{content:"";flex:1;height:1px;background:var(--line)}
 .shot-note strong{font-weight:800;color:#4A3900}
 .spec-box{margin-top:14px;padding:14px 15px;border-radius:14px;background:#fff;border:1px solid var(--line);box-shadow:0 1px 2px rgba(15,30,26,.03)}
 .spec-list{display:grid;padding:0;list-style:none}
@@ -589,12 +590,12 @@ main{padding:8px 0 34px}
       <span class="eyebrow">비대면 셀프개통</span>
       <h2>개통 화면, 그대로 따라하세요</h2>
     </div>
-    <p class="sec-lead">화면을 누르면 크게 볼 수 있어요. 일반유심은 10단계, eSIM은 06~11 전용 화면이에요.</p>
+    <p class="sec-lead">화면을 누르면 크게 볼 수 있어요. 일반유심은 10단계, eSIM은 01~05 공통 + 06~11 전용으로 11단계예요.</p>
 
     <div class="tabs" data-tabs>
       <div class="tablist" role="tablist" aria-label="개통 방식 선택">
         <button class="tab is-active" type="button" role="tab" id="tab-usim" aria-controls="panel-usim" aria-selected="true">일반유심 <span>10단계</span></button>
-        <button class="tab" type="button" role="tab" id="tab-esim" aria-controls="esim" aria-selected="false" tabindex="-1">eSIM <span>11단계 · 06~11</span></button>
+        <button class="tab" type="button" role="tab" id="tab-esim" aria-controls="esim" aria-selected="false" tabindex="-1">eSIM <span>11단계</span></button>
       </div>
 
       <div class="panel is-active" id="panel-usim" role="tabpanel" aria-labelledby="tab-usim">
@@ -641,9 +642,24 @@ main{padding:8px 0 34px}
           <li>아이폰 11+ / 갤럭시 S23+</li>
           <li>XS·XR 제외</li>
         </ul>
-        <p class="sec-lead">eSIM은 <b>Step 01~05까지 일반유심과 같고</b>, Step 06부터 <b>ESIM</b>을 선택해 단말(EID·IMEI) 정보를 입력해요. 총 11단계예요.</p>
-        <p class="esim-common">Step 01~05 공통: 주소창에 세로모바일.com 접속 → LG 통신망 선택 → 안면인증 → 본인인증 → 가입유형 선택 · <a href="#steps" data-open-tab="usim">01~05 공통 화면 보기</a></p>
+        <p class="sec-lead">eSIM 비대면 셀프개통 11단계 — <b>Step 01~05는 일반유심과 공통</b>, Step 06부터는 <b>eSIM 전용</b> 화면(ESIM 선택 → EID·IMEI 입력)이에요.</p>
         <div class="shot-grid">
+          <a class="shot" href="images/step-01.jpg" target="_blank" rel="noopener" data-label="eSIM Step 01 (공통) · 주소창에 세로모바일.com을 검색하여 접속하기">
+            <img src="images/step-01.jpg" alt="eSIM Step 01 공통 — 주소창에 세로모바일.com을 검색하여 접속하기 실제 화면" width="941" height="1315" loading="lazy">
+          </a>
+          <a class="shot" href="images/step-02.jpg" target="_blank" rel="noopener" data-label="eSIM Step 02 (공통) · 통신망 선택 — eSIM은 LG U+ L망 선불 전용">
+            <img src="images/step-02.jpg" alt="eSIM Step 02 공통 — 통신망 선택 (eSIM은 LG U+ L망 선불 전용) 실제 화면" width="941" height="1303" loading="lazy">
+          </a>
+          <a class="shot" href="images/step-03.jpg" target="_blank" rel="noopener" data-label="eSIM Step 03 (공통) · 안면인증 진행하기">
+            <img src="images/step-03.jpg" alt="eSIM Step 03 공통 — 안면인증 진행하기 실제 화면" width="941" height="1322" loading="lazy">
+          </a>
+          <a class="shot" href="images/step-04.jpg" target="_blank" rel="noopener" data-label="eSIM Step 04 (공통) · 본인인증 — 인증수단 중 하나 선택">
+            <img src="images/step-04.jpg" alt="eSIM Step 04 공통 — 본인인증 진행, 인증수단 중 하나 선택 실제 화면" width="941" height="1298" loading="lazy">
+          </a>
+          <a class="shot" href="images/step-05.jpg" target="_blank" rel="noopener" data-label="eSIM Step 05 (공통) · 가입유형 선택하기 (신규·번호이동, 선불·후불)">
+            <img src="images/step-05.jpg" alt="eSIM Step 05 공통 — 가입유형 선택하기 신규·번호이동, 선불·후불 실제 화면" width="941" height="1317" loading="lazy">
+          </a>
+          <div class="shot-sep"><span>여기부터 eSIM 전용 · Step 06~11</span></div>
           <a class="shot" href="images/esim-06.jpg" target="_blank" rel="noopener" data-label="eSIM Step 06 · 유심보유 - ESIM 선택 (발급 비용 2,750원)">
             <img src="images/esim-06.jpg" alt="eSIM Step 06 유심보유 - ESIM 선택, 발급 비용 2,750원 실제 화면" width="941" height="1325" loading="lazy">
           </a>
